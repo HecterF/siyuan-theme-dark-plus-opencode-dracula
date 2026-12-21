@@ -2867,6 +2867,30 @@ const config = {
             // 批注功能开关
             enable: true,
         },
+        ansi: { // ANSI 终端渲染
+            enable: true, // 功能开关
+            languages: [ // 触发渲染的代码块语言列表
+                'ansi',
+                'terminal',
+                'console',
+            ],
+            render: {
+                boldAsBright: true, // 粗体文本使用高亮前景色
+            },
+            toolbar: { // 菜单栏
+                enable: true,
+                display: true,
+                id: 'toolbar-theme-ansi',
+                hotkey: () => config.theme.hotkeys.ansi.render,
+                label: {
+                    zh_CN: 'ANSI 终端渲染',
+                    zh_CHT: 'ANSI 終端渲染',
+                    other: 'ANSI Terminal Rendering',
+                },
+                icon: '#iconCode',
+                index: -3,
+            },
+        },
         hotkeys: {
             // 快捷键
             style: {
@@ -2905,6 +2929,17 @@ const config = {
                     Shift: true,
                     Alt: true,
                     key: 'E',
+                },
+            },
+            ansi: {
+                render: {
+                    // ANSI 终端渲染(Shift + Alt + A)
+                    enable: false,
+                    CtrlCmd: false,
+                    WinCtrl: false,
+                    Shift: true,
+                    Alt: true,
+                    key: 'A',
                 },
             },
             timestamp: {
@@ -3270,6 +3305,7 @@ const custom = {
             [config.theme.typewriter.switch.toolbar.id]: { default: false }, // 打字机模式
             [config.theme.dock.fold.toolbar.id]: { default: false }, // 专注模式
             [config.theme.readonly.toolbar.id]: { default: false }, // 只读模式
+            [config.theme.ansi.toolbar.id]: { default: true }, // ANSI 终端渲染
         },
         tooldock: {
             position: {

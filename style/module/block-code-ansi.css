@@ -1,0 +1,157 @@
+/* 代码块 ANSI 终端渲染 */
+.b3-typography .ansi-escape,
+.protyle-wysiwyg .ansi-escape {
+  display: none;
+}
+.b3-typography .ansi-fg-black,
+.protyle-wysiwyg .ansi-fg-black {
+  color: var(--custom-block-code-ansi-black);
+}
+.b3-typography .ansi-fg-red,
+.protyle-wysiwyg .ansi-fg-red {
+  color: var(--custom-block-code-ansi-red);
+}
+.b3-typography .ansi-fg-green,
+.protyle-wysiwyg .ansi-fg-green {
+  color: var(--custom-block-code-ansi-green);
+}
+.b3-typography .ansi-fg-yellow,
+.protyle-wysiwyg .ansi-fg-yellow {
+  color: var(--custom-block-code-ansi-yellow);
+}
+.b3-typography .ansi-fg-blue,
+.protyle-wysiwyg .ansi-fg-blue {
+  color: var(--custom-block-code-ansi-blue);
+}
+.b3-typography .ansi-fg-magenta,
+.protyle-wysiwyg .ansi-fg-magenta {
+  color: var(--custom-block-code-ansi-magenta);
+}
+.b3-typography .ansi-fg-cyan,
+.protyle-wysiwyg .ansi-fg-cyan {
+  color: var(--custom-block-code-ansi-cyan);
+}
+.b3-typography .ansi-fg-white,
+.protyle-wysiwyg .ansi-fg-white {
+  color: var(--custom-block-code-ansi-white);
+}
+.b3-typography .ansi-fg-bright-black,
+.protyle-wysiwyg .ansi-fg-bright-black {
+  color: var(--custom-block-code-ansi-bright-black);
+}
+.b3-typography .ansi-fg-bright-red,
+.protyle-wysiwyg .ansi-fg-bright-red {
+  color: var(--custom-block-code-ansi-bright-red);
+}
+.b3-typography .ansi-fg-bright-green,
+.protyle-wysiwyg .ansi-fg-bright-green {
+  color: var(--custom-block-code-ansi-bright-green);
+}
+.b3-typography .ansi-fg-bright-yellow,
+.protyle-wysiwyg .ansi-fg-bright-yellow {
+  color: var(--custom-block-code-ansi-bright-yellow);
+}
+.b3-typography .ansi-fg-bright-blue,
+.protyle-wysiwyg .ansi-fg-bright-blue {
+  color: var(--custom-block-code-ansi-bright-blue);
+}
+.b3-typography .ansi-fg-bright-magenta,
+.protyle-wysiwyg .ansi-fg-bright-magenta {
+  color: var(--custom-block-code-ansi-bright-magenta);
+}
+.b3-typography .ansi-fg-bright-cyan,
+.protyle-wysiwyg .ansi-fg-bright-cyan {
+  color: var(--custom-block-code-ansi-bright-cyan);
+}
+.b3-typography .ansi-fg-bright-white,
+.protyle-wysiwyg .ansi-fg-bright-white {
+  color: var(--custom-block-code-ansi-bright-white);
+}
+.b3-typography .ansi-bg-black,
+.protyle-wysiwyg .ansi-bg-black {
+  background-color: var(--custom-block-code-ansi-black);
+}
+.b3-typography .ansi-bg-red,
+.protyle-wysiwyg .ansi-bg-red {
+  background-color: var(--custom-block-code-ansi-red);
+}
+.b3-typography .ansi-bg-green,
+.protyle-wysiwyg .ansi-bg-green {
+  background-color: var(--custom-block-code-ansi-green);
+}
+.b3-typography .ansi-bg-yellow,
+.protyle-wysiwyg .ansi-bg-yellow {
+  background-color: var(--custom-block-code-ansi-yellow);
+}
+.b3-typography .ansi-bg-blue,
+.protyle-wysiwyg .ansi-bg-blue {
+  background-color: var(--custom-block-code-ansi-blue);
+}
+.b3-typography .ansi-bg-magenta,
+.protyle-wysiwyg .ansi-bg-magenta {
+  background-color: var(--custom-block-code-ansi-magenta);
+}
+.b3-typography .ansi-bg-cyan,
+.protyle-wysiwyg .ansi-bg-cyan {
+  background-color: var(--custom-block-code-ansi-cyan);
+}
+.b3-typography .ansi-bg-white,
+.protyle-wysiwyg .ansi-bg-white {
+  background-color: var(--custom-block-code-ansi-white);
+}
+.b3-typography .ansi-bg-bright-black,
+.protyle-wysiwyg .ansi-bg-bright-black {
+  background-color: var(--custom-block-code-ansi-bright-black);
+}
+.b3-typography .ansi-bg-bright-red,
+.protyle-wysiwyg .ansi-bg-bright-red {
+  background-color: var(--custom-block-code-ansi-bright-red);
+}
+.b3-typography .ansi-bg-bright-green,
+.protyle-wysiwyg .ansi-bg-bright-green {
+  background-color: var(--custom-block-code-ansi-bright-green);
+}
+.b3-typography .ansi-bg-bright-yellow,
+.protyle-wysiwyg .ansi-bg-bright-yellow {
+  background-color: var(--custom-block-code-ansi-bright-yellow);
+}
+.b3-typography .ansi-bg-bright-blue,
+.protyle-wysiwyg .ansi-bg-bright-blue {
+  background-color: var(--custom-block-code-ansi-bright-blue);
+}
+.b3-typography .ansi-bg-bright-magenta,
+.protyle-wysiwyg .ansi-bg-bright-magenta {
+  background-color: var(--custom-block-code-ansi-bright-magenta);
+}
+.b3-typography .ansi-bg-bright-cyan,
+.protyle-wysiwyg .ansi-bg-bright-cyan {
+  background-color: var(--custom-block-code-ansi-bright-cyan);
+}
+.b3-typography .ansi-bg-bright-white,
+.protyle-wysiwyg .ansi-bg-bright-white {
+  background-color: var(--custom-block-code-ansi-bright-white);
+}
+.b3-typography .ansi-bold,
+.protyle-wysiwyg .ansi-bold {
+  font-weight: bold;
+}
+.b3-typography .ansi-dim,
+.protyle-wysiwyg .ansi-dim {
+  opacity: 0.6;
+}
+.b3-typography .ansi-italic,
+.protyle-wysiwyg .ansi-italic {
+  font-style: italic;
+}
+.b3-typography .ansi-underline,
+.protyle-wysiwyg .ansi-underline {
+  text-decoration: underline;
+}
+.b3-typography .ansi-strikethrough,
+.protyle-wysiwyg .ansi-strikethrough {
+  text-decoration: line-through;
+}
+.b3-typography .ansi-underline.ansi-strikethrough,
+.protyle-wysiwyg .ansi-underline.ansi-strikethrough {
+  text-decoration: underline line-through;
+}

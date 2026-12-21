@@ -7,7 +7,7 @@
 .sy__outline [data-node-id] span[data-type~=em],
 .protyle-wysiwyg [data-node-id] span[data-type~=em],
 .b3-typography span[data-type~=em] {
-  color: currentColor;
+  color: var(--custom-span-em-color);
 }
 #sidebar [data-type="sidebar-outline"] [data-node-id] span[data-type~=em],
 .sy__outline [data-node-id] span[data-type~=em] {

@@ -3,6 +3,54 @@
 /* @import url(/appearance/themes/daylight/theme.css); */
 
 .light-root() {
+    /* OpenCode Dracula 调色板 | OpenCode Dracula palette */
+    --custom-dracula-background: #f8f8f2;
+    --custom-dracula-current-line: #e8e8e2;
+    --custom-dracula-text: #282a36;
+    --custom-dracula-comment: #6272a4;
+    --custom-dracula-cyan: #8be9fd;
+    --custom-dracula-green: #50fa7b;
+    --custom-dracula-orange: #ffb86c;
+    --custom-dracula-pink: #ff79c6;
+    --custom-dracula-purple: #bd93f9;
+    --custom-dracula-red: #ff5555;
+    --custom-dracula-yellow: #f1fa8c;
+
+    /* OpenCode Dracula 语法高亮 | OpenCode Dracula syntax highlighting */
+    --custom-dracula-syntax-comment: var(--custom-dracula-comment);
+    --custom-dracula-syntax-keyword: var(--custom-dracula-pink);
+    --custom-dracula-syntax-string: var(--custom-dracula-yellow);
+    --custom-dracula-syntax-string-escape: var(--custom-dracula-syntax-keyword);
+    --custom-dracula-syntax-primitive: var(--custom-dracula-green);
+    --custom-dracula-syntax-operator: var(--custom-dracula-pink);
+    --custom-dracula-syntax-variable: var(--custom-dracula-text);
+    --custom-dracula-syntax-property: var(--custom-dracula-text);
+    --custom-dracula-syntax-type: var(--custom-dracula-cyan);
+    --custom-dracula-syntax-constant: var(--custom-dracula-purple);
+    --custom-dracula-syntax-punctuation: var(--custom-dracula-text);
+    --custom-dracula-syntax-info: var(--custom-dracula-orange);
+    --custom-dracula-syntax-regexp: var(--custom-dracula-text);
+    --custom-dracula-syntax-diff-add: var(--custom-dracula-green);
+    --custom-dracula-syntax-diff-delete: var(--custom-dracula-red);
+    --custom-dracula-diff-add-background: #e0ffe0;
+    --custom-dracula-diff-delete-background: #ffe0e0;
+
+    /* OpenCode Dracula Markdown 渲染 | OpenCode Dracula markdown rendering */
+    --custom-markdown-text-color: var(--custom-dracula-text);
+    --custom-block-code-background-color: var(--custom-dracula-background);
+    --custom-block-quote-color: var(--custom-dracula-comment);
+    --custom-line-color: var(--custom-dracula-comment);
+    --custom-list-item-color: var(--custom-dracula-purple);
+    --custom-list-enumeration-color: var(--custom-dracula-cyan);
+    --custom-span-code-color: var(--custom-dracula-green);
+    --custom-span-strong-color: var(--custom-dracula-orange);
+    --custom-span-em-color: var(--custom-dracula-yellow);
+    --custom-span-link-hover-color: var(--custom-dracula-cyan);
+    --b3-protyle-code-background: var(--custom-dracula-background);
+    --b3-protyle-inline-link-color: var(--custom-dracula-pink);
+    --b3-protyle-inline-strong-color: var(--custom-dracula-orange);
+    --b3-protyle-inline-em-color: var(--custom-dracula-yellow);
+
     /* 全局背景透明颜色 | Global background transparent color */
     --custom-background-transparent-color: rgba(255, 255, 255, 0.125);
 
@@ -45,18 +93,36 @@
     --custom-span-block-ref-color: var(--custom-striking-color);
 
     /* 思源内部超链接颜色 | The color of SiYuan internal hyperlink */
-    --custom-span-siyuan-link-color: var(--b3-protyle-inline-blockref-color);
+    --custom-span-siyuan-link-color: var(--custom-dracula-pink);
 
     /* 子标题及其对应大纲颜色 | Subheadings and their corresponding outline colors */
-    --custom-h1-color: var(--b3-theme-on-background);
-    --custom-h2-color: var(--custom-color-4-4);
-    --custom-h3-color: var(--custom-color-7-4);
-    --custom-h4-color: var(--custom-color-9-0);
-    --custom-h5-color: var(--custom-color-6-0);
-    --custom-h6-color: var(--custom-color-8-0);
+    --custom-h1-color: var(--custom-dracula-purple);
+    --custom-h2-color: var(--custom-dracula-purple);
+    --custom-h3-color: var(--custom-dracula-purple);
+    --custom-h4-color: var(--custom-dracula-purple);
+    --custom-h5-color: var(--custom-dracula-purple);
+    --custom-h6-color: var(--custom-dracula-purple);
 
     /* 代码块行号背景颜色 | The background color of code block linenumber */
     --custom-block-code-linenumber-background-color: var(--custom-transparent-light);
+
+    /* 代码块 ANSI 渲染调色板(前景与背景共用) | The ANSI color palette for code block rendering (shared by foreground and background) */
+    --custom-block-code-ansi-black: #383a42;
+    --custom-block-code-ansi-red: #e45649;
+    --custom-block-code-ansi-green: #50a14f;
+    --custom-block-code-ansi-yellow: #c18401;
+    --custom-block-code-ansi-blue: #4078f2;
+    --custom-block-code-ansi-magenta: #a626a4;
+    --custom-block-code-ansi-cyan: #0184bc;
+    --custom-block-code-ansi-white: #a0a1a7;
+    --custom-block-code-ansi-bright-black: #909298;
+    --custom-block-code-ansi-bright-red: #ec7a85;
+    --custom-block-code-ansi-bright-green: #78ba78;
+    --custom-block-code-ansi-bright-yellow: #d9a34a;
+    --custom-block-code-ansi-bright-blue: #7f9df5;
+    --custom-block-code-ansi-bright-magenta: #c95cd0;
+    --custom-block-code-ansi-bright-cyan: #4fb3c7;
+    --custom-block-code-ansi-bright-white: #0f1011;
 
     /* 思源标签颜色 | The color of tag */
     --custom-span-tag-color: var(--b3-theme-on-surface);

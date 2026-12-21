@@ -1,0 +1,163 @@
+/* OpenCode Dracula Markdown 渲染与代码高亮 */
+
+/* Markdown 基础文本颜色 */
+.b3-typography,
+.protyle-wysiwyg {
+    color: var(--custom-markdown-text-color);
+}
+
+/* 超链接悬浮颜色 */
+.protyle-wysiwyg [data-node-id] span[data-type~=a]:hover,
+.protyle-wysiwyg [data-node-id] span[data-type~=url]:hover,
+.protyle-wysiwyg [data-node-id] span[data-type~=a][data-href^="siyuan:"]:hover,
+.protyle-wysiwyg [data-node-id] span[data-type~=url][data-href^="siyuan:"]:hover,
+.protyle-wysiwyg a:hover,
+.protyle-wysiwyg a[href^="siyuan:"]:hover,
+.b3-typography a:hover,
+.b3-typography a[href^="siyuan:"]:hover {
+    color: var(--custom-span-link-hover-color);
+}
+
+/* 列表标志颜色 */
+.protyle-wysiwyg [data-node-id].li[data-subtype="u"] > .protyle-action {
+    color: var(--custom-list-item-color);
+}
+
+.protyle-wysiwyg [data-node-id].li[data-subtype="o"] > .protyle-action {
+    color: var(--custom-list-enumeration-color);
+}
+
+.b3-typography ul > li::marker {
+    color: var(--custom-list-item-color);
+}
+
+.b3-typography ol > li::marker {
+    color: var(--custom-list-enumeration-color);
+}
+
+/* 水平分隔线颜色 */
+.b3-typography hr {
+    border-bottom-color: var(--custom-line-color);
+}
+
+/* 代码块文本颜色 */
+:is(.b3-typography, .protyle-wysiwyg) .code-block,
+:is(.b3-typography, .protyle-wysiwyg) .hljs {
+    color: var(--custom-dracula-syntax-variable);
+}
+
+/* 代码高亮: 注释 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-comment,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-quote,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-code,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-formula {
+    color: var(--custom-dracula-syntax-comment);
+    font-style: italic;
+}
+
+/* 代码高亮: 关键字 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-keyword,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-doctag,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-tag,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-template-tag,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.language_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-name,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-bullet,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-pseudo {
+    color: var(--custom-dracula-syntax-keyword);
+}
+
+/* 代码高亮: 字符串 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-string,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta-string {
+    color: var(--custom-dracula-syntax-string);
+}
+
+/* 代码高亮: 正则表达式 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-regexp {
+    color: var(--custom-dracula-syntax-regexp);
+}
+
+/* 代码高亮: 常量 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-number,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-literal,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-symbol,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.constant_ {
+    color: var(--custom-dracula-syntax-constant);
+}
+
+/* 代码高亮: 函数 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_.invoke__,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-function .hljs-title,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-id {
+    color: var(--custom-dracula-syntax-primitive);
+}
+
+/* 代码高亮: 类型 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-type,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-built_in,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_.inherited__,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-class .hljs-title {
+    color: var(--custom-dracula-syntax-type);
+}
+
+/* 代码高亮: 标题/章节 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-section {
+    color: var(--custom-dracula-syntax-keyword);
+    font-weight: 700;
+}
+
+/* 代码高亮: 变量/属性 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attr,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attribute,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-property,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-template-variable,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-params,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-subst,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-class,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-attr {
+    color: var(--custom-dracula-syntax-property);
+}
+
+/* 代码高亮: 运算符 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-operator {
+    color: var(--custom-dracula-syntax-operator);
+}
+
+/* 代码高亮: 标点 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-punctuation,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-tag {
+    color: var(--custom-dracula-syntax-punctuation);
+}
+
+/* 代码高亮: 链接 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-link {
+    color: var(--custom-dracula-syntax-info);
+}
+
+/* 代码高亮: 强调 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-emphasis {
+    color: var(--custom-dracula-syntax-variable);
+    font-style: italic;
+}
+
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-strong {
+    color: var(--custom-dracula-syntax-variable);
+    font-weight: bold;
+}
+
+/* 代码高亮: 差异 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-addition {
+    color: var(--custom-dracula-syntax-diff-add);
+    background-color: var(--custom-dracula-diff-add-background);
+}
+
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-deletion {
+    color: var(--custom-dracula-syntax-diff-delete);
+    background-color: var(--custom-dracula-diff-delete-background);
+}

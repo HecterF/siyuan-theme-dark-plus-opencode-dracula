@@ -1,6 +1,51 @@
 /* 自动应用的深色主题配置 */
 /* @import url(/appearance/themes/midnight/theme.css); */
 :root[data-theme-mode=dark] {
+  /* OpenCode Dracula 调色板 | OpenCode Dracula palette */
+  --custom-dracula-background: #282a36;
+  --custom-dracula-current-line: #44475a;
+  --custom-dracula-text: #f8f8f2;
+  --custom-dracula-comment: #6272a4;
+  --custom-dracula-cyan: #8be9fd;
+  --custom-dracula-green: #50fa7b;
+  --custom-dracula-orange: #ffb86c;
+  --custom-dracula-pink: #ff79c6;
+  --custom-dracula-purple: #bd93f9;
+  --custom-dracula-red: #ff5555;
+  --custom-dracula-yellow: #f1fa8c;
+  /* OpenCode Dracula 语法高亮 | OpenCode Dracula syntax highlighting */
+  --custom-dracula-syntax-comment: var(--custom-dracula-comment);
+  --custom-dracula-syntax-keyword: var(--custom-dracula-pink);
+  --custom-dracula-syntax-string: var(--custom-dracula-yellow);
+  --custom-dracula-syntax-string-escape: var(--custom-dracula-syntax-keyword);
+  --custom-dracula-syntax-primitive: var(--custom-dracula-green);
+  --custom-dracula-syntax-operator: var(--custom-dracula-pink);
+  --custom-dracula-syntax-variable: var(--custom-dracula-text);
+  --custom-dracula-syntax-property: var(--custom-dracula-text);
+  --custom-dracula-syntax-type: var(--custom-dracula-cyan);
+  --custom-dracula-syntax-constant: var(--custom-dracula-purple);
+  --custom-dracula-syntax-punctuation: var(--custom-dracula-text);
+  --custom-dracula-syntax-info: var(--custom-dracula-orange);
+  --custom-dracula-syntax-regexp: var(--custom-dracula-text);
+  --custom-dracula-syntax-diff-add: var(--custom-dracula-green);
+  --custom-dracula-syntax-diff-delete: var(--custom-dracula-red);
+  --custom-dracula-diff-add-background: #1a3a1a;
+  --custom-dracula-diff-delete-background: #3a1a1a;
+  /* OpenCode Dracula Markdown 渲染 | OpenCode Dracula markdown rendering */
+  --custom-markdown-text-color: var(--custom-dracula-text);
+  --custom-block-code-background-color: var(--custom-dracula-background);
+  --custom-block-quote-color: var(--custom-dracula-comment);
+  --custom-line-color: var(--custom-dracula-comment);
+  --custom-list-item-color: var(--custom-dracula-purple);
+  --custom-list-enumeration-color: var(--custom-dracula-cyan);
+  --custom-span-code-color: var(--custom-dracula-green);
+  --custom-span-strong-color: var(--custom-dracula-orange);
+  --custom-span-em-color: var(--custom-dracula-yellow);
+  --custom-span-link-hover-color: var(--custom-dracula-cyan);
+  --b3-protyle-code-background: var(--custom-dracula-background);
+  --b3-protyle-inline-link-color: var(--custom-dracula-pink);
+  --b3-protyle-inline-strong-color: var(--custom-dracula-orange);
+  --b3-protyle-inline-em-color: var(--custom-dracula-yellow);
   /* 全局背景透明颜色 | Global background transparent color */
   --custom-background-transparent-color: rgba(0, 0, 0, 0.125);
   /* 背景图片 */
@@ -32,16 +77,33 @@
   /* 思源块引用颜色 | The color of SiYuan block reference */
   --custom-span-block-ref-color: var(--custom-striking-color);
   /* 思源内部超链接颜色 | The color of SiYuan internal hyperlink */
-  --custom-span-siyuan-link-color: var(--custom-color-8-3);
+  --custom-span-siyuan-link-color: var(--custom-dracula-pink);
   /* 子标题及其对应大纲颜色 | Subheadings and their corresponding outline colors */
-  --custom-h1-color: var(--b3-theme-on-background);
-  --custom-h2-color: var(--b3-card-info-color);
-  --custom-h3-color: var(--b3-card-warning-color);
-  --custom-h4-color: var(--b3-card-success-color);
-  --custom-h5-color: var(--b3-card-error-color);
-  --custom-h6-color: var(--custom-color-8-3);
+  --custom-h1-color: var(--custom-dracula-purple);
+  --custom-h2-color: var(--custom-dracula-purple);
+  --custom-h3-color: var(--custom-dracula-purple);
+  --custom-h4-color: var(--custom-dracula-purple);
+  --custom-h5-color: var(--custom-dracula-purple);
+  --custom-h6-color: var(--custom-dracula-purple);
   /* 代码块行号背景颜色 | The background color of code block linenumber */
   --custom-block-code-linenumber-background-color: var(--custom-transparent);
+  /* 代码块 ANSI 渲染调色板(前景与背景共用) | The ANSI color palette for code block rendering (shared by foreground and background) */
+  --custom-block-code-ansi-black: #4d545e;
+  --custom-block-code-ansi-red: #e06c75;
+  --custom-block-code-ansi-green: #98c379;
+  --custom-block-code-ansi-yellow: #e5c07b;
+  --custom-block-code-ansi-blue: #61afef;
+  --custom-block-code-ansi-magenta: #c678dd;
+  --custom-block-code-ansi-cyan: #56b6c2;
+  --custom-block-code-ansi-white: #abb2bf;
+  --custom-block-code-ansi-bright-black: #5c6370;
+  --custom-block-code-ansi-bright-red: #f28b92;
+  --custom-block-code-ansi-bright-green: #b1e08a;
+  --custom-block-code-ansi-bright-yellow: #ffd479;
+  --custom-block-code-ansi-bright-blue: #80c7ff;
+  --custom-block-code-ansi-bright-magenta: #e2a2ff;
+  --custom-block-code-ansi-bright-cyan: #7ce8e8;
+  --custom-block-code-ansi-bright-white: #ffffff;
   /* 思源标签颜色 | The color of tag */
   --custom-span-tag-color: var(--b3-theme-on-primary);
   /* 思源标签背景颜色 | The background color of tag */

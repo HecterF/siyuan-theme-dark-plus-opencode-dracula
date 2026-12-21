@@ -400,6 +400,7 @@ switch (window.theme.clientMode) {
 import(window.theme.addURLParam(`${window.theme.root}/script/module/html.js`));
 
 /* 加载主题功能 */
+import(window.theme.addURLParam(`${window.theme.root}/script/module/ansi.js`));
 import(window.theme.addURLParam(`${window.theme.root}/script/module/background.js`));
 import(window.theme.addURLParam(`${window.theme.root}/script/module/blockattrs.js`));
 import(window.theme.addURLParam(`${window.theme.root}/script/module/doc.js`));

@@ -2,6 +2,8 @@
 .b3-typography blockquote,
 .protyle-wysiwyg [data-node-id].bq {
   background-color: var(--custom-block-quote-background-color);
+  color: var(--custom-block-quote-color);
+  font-style: italic;
   border-left: 3px solid var(--custom-line-color);
   padding-left: calc(0.5em - 3px);
 }

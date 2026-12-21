@@ -286,8 +286,14 @@
     /* 块引用波浪线动画图标 | The icon of wavy line animation */
     --custom-span-ref-animation-icon: url(/appearance/themes/Dark+/icon/wavy-line.svg);
 
+    /* Markdown 渲染文本颜色 | The text color of rendered markdown */
+    --custom-markdown-text-color: var(--b3-theme-on-background);
+
     /* 行内代码文本颜色 | Inline code text color */
     --custom-span-code-color: currentColor;
+
+    /* 超链接悬浮颜色 | The hover color of hyperlink */
+    --custom-span-link-hover-color: var(--b3-protyle-inline-link-color);
 
     /* 图片反色滤波器 | Image inverted filter */
     --custom-image-filter-invert: invert(100%);
@@ -487,11 +493,31 @@
     --custom-block-code-linenumber-separator-width: 2px;
     --custom-block-code-linenumber-separator-color: var(--b3-border-color);
 
+    /* 代码块 ANSI 渲染调色板(前景与背景共用) | The ANSI color palette for code block rendering (shared by foreground and background) */
+    --custom-block-code-ansi-black: #4d545e;
+    --custom-block-code-ansi-red: #e06c75;
+    --custom-block-code-ansi-green: #98c379;
+    --custom-block-code-ansi-yellow: #e5c07b;
+    --custom-block-code-ansi-blue: #61afef;
+    --custom-block-code-ansi-magenta: #c678dd;
+    --custom-block-code-ansi-cyan: #56b6c2;
+    --custom-block-code-ansi-white: #abb2bf;
+    --custom-block-code-ansi-bright-black: #5c6370;
+    --custom-block-code-ansi-bright-red: #f28b92;
+    --custom-block-code-ansi-bright-green: #b1e08a;
+    --custom-block-code-ansi-bright-yellow: #ffd479;
+    --custom-block-code-ansi-bright-blue: #80c7ff;
+    --custom-block-code-ansi-bright-magenta: #e2a2ff;
+    --custom-block-code-ansi-bright-cyan: #7ce8e8;
+    --custom-block-code-ansi-bright-white: #ffffff;
+
     /* 嵌入块背景颜色 | The background color of embed block */
     --custom-block-embed-background-color: var(--custom-transparent-lighter);
 
     /* 引述块背景颜色 | The background color of quote block */
     --custom-block-quote-background-color: var(--custom-transparent-lighter);
+    /* 引述块文本颜色 | The text color of quote block */
+    --custom-block-quote-color: var(--b3-theme-on-surface);
 
     /* 超级块背景颜色 | The background color of super block */
     --custom-block-super-background-color: var(--custom-transparent-lighter);
@@ -605,6 +631,9 @@
     /* 列表项聚焦颜色 | List item focus color */
     --custom-list-item-color: var(--b3-protyle-inline-link-color);
 
+    /* 有序列表序号颜色 | Ordered list marker color */
+    --custom-list-enumeration-color: var(--b3-protyle-inline-link-color);
+
     /* 标记文字背景颜色 | The background color of the marker text */
     --cusotm-span-mark-background-color: var(--b3-theme-primary-lighter);
 
@@ -656,6 +685,9 @@
     /* 继承样式 | Inherit style */
     // --custom-span-strong-color: unset;
     --custom-span-strong-color: var(--b3-protyle-inline-strong-color);
+
+    /* 思源斜体文本颜色 | The color of italic text */
+    --custom-span-em-color: var(--b3-protyle-inline-em-color);
 
     /* 拖拽参考线颜色 | The color of drag guide */
     --custom-drag-top-shadow-color: var(--b3-theme-primary);
