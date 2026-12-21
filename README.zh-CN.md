@@ -24,6 +24,16 @@
 
 现已上架[思源笔记社区集市](https://github.com/siyuan-note/bazaar), 如果您喜欢本主题, 欢迎为本项目点亮一个⭐!
 
+## 版权说明
+
+本主题基于 **Zuoqiu Yingyi（[@Zuoqiu-Yingyi](https://github.com/Zuoqiu-Yingyi)）** 创作的 [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) 修改而来，原项目采用 **GNU Affero General Public License v3.0（AGPL-3.0）** 许可。原始版权、作者署名及许可证声明均予以保留。
+
+本仓库的修改内容（OpenCode Dracula Markdown 配色与语法高亮、ANSI 终端渲染等）由 **HecterF** 维护，并沿用同一 AGPL-3.0 许可证发布。完整许可证文本见 [LICENSE](./LICENSE)。
+
+- 原项目：<https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus>
+- 原作者：Zuoqiu Yingyi（<https://github.com/Zuoqiu-Yingyi>）
+- 许可证：[GNU Affero General Public License v3.0](./LICENSE)
+
 ## **通知**
 
 **❗已迁移到插件, 并在本主题中默认禁用的功能❗**
@@ -689,8 +699,8 @@ export async function callback(config) {
 上述示例等效于如下代码片段:
 
 ```css
-:root[data-theme-mode=light][data-light-theme="Dark+"],
-:root[data-theme-mode=dark][data-dark-theme="Dark+"] {
+:root[data-theme-mode=light][data-light-theme="dark+dracula"],
+:root[data-theme-mode=dark][data-dark-theme="dark+dracula"] {
     /* 空行提示 */
     --custom-empty-p: "这里是空的 (´･-･)ﾉ㊫";
     --custom-empty-c: "这里是空的 (´･-･)ﾉ↹";
@@ -730,7 +740,7 @@ export async function callback(config) {
 上述示例等效于如下代码片段:
 
 ```css
-:root[data-theme-mode=light][data-light-theme="Dark+"] {
+:root[data-theme-mode=light][data-light-theme="dark+dracula"] {
     /* 浅色主题默认背景图片 */
     --custom-background-image: url("/widgets/background-light.png");
 
@@ -769,7 +779,7 @@ export async function callback(config) {
 上述示例等效于如下代码片段:
 
 ```css
-:root[data-theme-mode=dark][data-dark-theme="Dark+"] {
+:root[data-theme-mode=dark][data-dark-theme="dark+dracula"] {
     /* 深色主题默认背景图片 */
     --custom-background-image: url("/widgets/background-dark.png");
 

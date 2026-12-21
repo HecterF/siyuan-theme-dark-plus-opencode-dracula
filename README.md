@@ -24,6 +24,16 @@ A dark theme (which also supports light mode, can you imagine that ~) of [SiYuan
 
 It is now on the shelves of the [Siyuan Notes Community Bazaar](https://github.com/siyuan-note/bazaar). If you like this theme, welcome to light up ⭐ for this project!
 
+## COPYRIGHT & CREDITS
+
+This theme is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus), originally created by **Zuoqiu Yingyi** ([@Zuoqiu-Yingyi](https://github.com/Zuoqiu-Yingyi)) and licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. The original copyright, author attribution, and license notices are retained.
+
+Modifications in this repository (OpenCode Dracula markdown colors and syntax highlighting, ANSI terminal rendering, etc.) are maintained by **HecterF** and are distributed under the same AGPL-3.0 license. See [LICENSE](./LICENSE) for the full license text.
+
+- Original project: <https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus>
+- Original author: Zuoqiu Yingyi (<https://github.com/Zuoqiu-Yingyi>)
+- License: [GNU Affero General Public License v3.0](./LICENSE)
+
 ## **NOTICE**
 
 **❗The functions have been migrated to plugins and disabled by default in this theme❗**
@@ -689,8 +699,8 @@ For more configuration items, see [config.css](./style/module/config.css).
 The above example is equivalent to the following code snippet:
 
 ```css
-:root[data-theme-mode=light][data-light-theme="Dark+"], 
-:root[data-theme-mode=dark][data-dark-theme="Dark+"] {
+:root[data-theme-mode=light][data-light-theme="dark+dracula"], 
+:root[data-theme-mode=dark][data-dark-theme="dark+dracula"] {
     /* Blank line prompt */
     --custom-empty-p: "这里是空的 (´･-･)ﾉ㊫";
     --custom-empty-c: "这里是空的 (´･-･)ﾉ↹";
@@ -730,7 +740,7 @@ For more configuration items, see [config.css](./style/module/config.css) and [l
 The above example is equivalent to the following code snippet:
 
 ```css
-:root[data-theme-mode=light][data-light-theme="Dark+"] {
+:root[data-theme-mode=light][data-light-theme="dark+dracula"] {
     /* default background image for light color theme */
     --custom-background-image: url("/widgets/background-light.png");
 
@@ -769,7 +779,7 @@ For more configuration items, see [config.css](./style/module/config.css) and [d
 The above example is equivalent to the following code snippet:
 
 ```css
-:root[data-theme-mode=dark][data-dark-theme="Dark+"] {
+:root[data-theme-mode=dark][data-dark-theme="dark+dracula"] {
     /* default background image for dark color theme */
     --custom-background-image: url("/widgets/background-dark.png");
 
