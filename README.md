@@ -24,7 +24,8 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 | Element | Color |
 | --- | --- |
 | Normal text | `#dadada` |
-| Headings | `#bd93f9` |
+| Headings (h1 / h2 / h3 / h4 / h5-h6) | `#3cd1b1` / `#61AFEF` / `#C1E8D8` / `#AAD2FC` / `#bd93f9` |
+| Table header text | `#bd93f9` |
 | Links / hover | `#ff79c6` / `#8be9fd` |
 | Inline code | `#50fa7b` on Dracula background |
 | Bold text | `#ffb86c` |

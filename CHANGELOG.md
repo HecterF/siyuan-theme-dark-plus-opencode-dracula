@@ -2,6 +2,12 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.10
+
+- Integrate custom blockquote, callout text, task list, tab bar, document title and background image styles
+- Update mark colors to `#41EF15` text / `#3575F07A` background
+- Set table header text color to Dracula purple `#bd93f9`
+
 ## 3.1.9
 
 - Change normal Markdown text color to `#dadada`
