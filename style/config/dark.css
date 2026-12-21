@@ -52,6 +52,7 @@
   /* 背景图片 */
   --custom-background-image-landscape: url(/appearance/themes/dark+dracula/image/dark/background-main.jpg);
   --custom-background-image-portrait: url(/appearance/themes/dark+dracula/image/dark/background-main-portrait.jpg);
+  --custom-background-image: url("/widgets/plateau-stars.png");
   /* 对话框背景图片 */
   --custom-background-image-dialog: url(/appearance/themes/dark+dracula/image/dark/background-dialog.jpg);
   /* 标签图标 | The icon of tag */
@@ -80,10 +81,10 @@
   /* 思源内部超链接颜色 | The color of SiYuan internal hyperlink */
   --custom-span-siyuan-link-color: var(--custom-dracula-pink);
   /* 子标题及其对应大纲颜色 | Subheadings and their corresponding outline colors */
-  --custom-h1-color: var(--custom-dracula-purple);
-  --custom-h2-color: var(--custom-dracula-purple);
-  --custom-h3-color: var(--custom-dracula-purple);
-  --custom-h4-color: var(--custom-dracula-purple);
+  --custom-h1-color: #3cd1b1;
+  --custom-h2-color: #61AFEF;
+  --custom-h3-color: #C1E8D8;
+  --custom-h4-color: #AAD2FC;
   --custom-h5-color: var(--custom-dracula-purple);
   --custom-h6-color: var(--custom-dracula-purple);
   /* 代码块行号背景颜色 | The background color of code block linenumber */
@@ -111,6 +112,26 @@
   --custom-span-tag-background-color: rgba(189, 201, 255, 0.5);
   /* 列表转换成的表格鼠标悬浮背景颜色 | The background color of the mouse hover row of the table converted by a list */
   --custom-list-table-hover-background-color: #FFF1;
+  /* 引述块自定义 | Custom blockquote */
+  --bq-bg: #272b33;
+  --bq-border-color: #5286cc;
+  --bq-text-color: #61dafb;
+  --bq-padding: 12px 16px;
+  --bq-radius: 6px;
+  --bq-border-width: 4px;
+  /* 空行提示 | Blank line prompt */
+  --custom-empty-p: "";
+  --custom-empty-c: "";
+  --custom-empty-t: "";
+  --custom-empty-u: "";
+  --custom-empty-o: "";
+  /* 搜索结果匹配的关键词样式 | The style of matched keywords in the search results */
+  --custom-matched-keyword-color: #0724ff;
+  --custom-matched-keyword-background-color: #001aff;
+  /* 修改标记背景颜色与字体颜色 | Mark background and text colors */
+  --b3-protyle-inline-mark-background: #caf701;
+  --cusotm-span-mark-background-color: var(--b3-protyle-inline-mark-background);
+  --custom-span-mark-color: hsl(108, 87%, 51%);
   /* 👇👇👇 覆盖默认主题颜色 👇👇👇 */
   --b3-list-hover: #3f4041;
 }

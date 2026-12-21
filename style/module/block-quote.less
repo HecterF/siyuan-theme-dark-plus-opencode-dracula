@@ -3,11 +3,14 @@
 
 .b3-typography blockquote,
 .protyle-wysiwyg [data-node-id].bq {
-    background-color: var(--custom-block-quote-background-color);
-    color: var(--custom-block-quote-color);
+    background-color: var(--bq-bg) !important;
+    border-left: var(--bq-border-width) solid var(--bq-border-color) !important;
+    color: var(--bq-text-color) !important;
+    padding: var(--bq-padding) !important;
+    border-radius: var(--bq-radius) !important;
+    margin: 8px 0 !important;
     font-style: italic;
-    border-left: 3px solid var(--custom-line-color);
-    padding-left: calc(0.5em - 3px);
+    text-shadow: none !important;
 
     &::before {
         content: unset;
@@ -17,4 +20,9 @@
     +[data-node-id].bq {
         margin-top: 0.5em;
     }
+}
+
+.protyle-wysiwyg [data-node-id].bq *,
+.b3-typography blockquote * {
+    text-shadow: none !important;
 }

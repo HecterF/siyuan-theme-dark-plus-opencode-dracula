@@ -108,7 +108,10 @@
                 &.p {
                     [contenteditable][spellcheck] {
                         /* 已完成任务列表项删除线 */
-                        text-decoration: var(--custom-list-task-done-text-decoration);
+                        border-radius: 3px;
+                        background-color: transparent !important;
+                        color: var(--b3-theme-primary-lighter) !important;
+                        text-decoration: line-through;
                         opacity: var(--custom-list-task-done-opacity);
                     }
                 }
@@ -116,4 +119,15 @@
 
         }
     }
+}
+
+/* 只匹配父任务直接内容，不影响嵌套子任务 */
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) mark:not([style]),
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) span[data-type~=mark]:not([style]),
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) mark:hover:not([style]),
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) span[data-type~=mark]:hover:not([style]),
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) mark:not(:hover):not([style]),
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) span[data-type~=mark]:not(:hover):not([style]) {
+    color: var(--b3-theme-primary-lighter) !important;
+    background-color: transparent !important;
 }
