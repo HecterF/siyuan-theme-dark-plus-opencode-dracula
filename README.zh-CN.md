@@ -15,7 +15,7 @@
 
 - OpenCode Dracula 风格 Markdown 配色：标题、链接、斜体、加粗、行内代码、引述块、水平分隔线、列表标记
 - OpenCode Dracula 代码块语法高亮调色板（highlight.js）
-- 同时支持深色与浅色模式
+- 仅支持深色模式
 - 基于 Dark+ 的布局、列表辅助线、标题编号等主题功能
 - ANSI 终端渲染可在完整仓库中使用（依赖 `theme.js`）；集市上架的 `package.zip` 按思源集市规则排除了 `theme.js`
 
@@ -31,7 +31,7 @@
 | 引述块 | `#6272a4`，斜体 |
 | 水平分隔线 / 边框 | `#6272a4` |
 | 无序 / 有序列表标记 | `#bd93f9` / `#8be9fd` |
-| 代码块背景（深色 / 浅色） | `#282a36` / `#f8f8f2` |
+| 代码块背景 | `#282a36` |
 | 注释 / 关键字 / 字符串 | `#6272a4` / `#ff79c6` / `#f1fa8c` |
 | 函数 / 类型 / 常量 | `#50fa7b` / `#8be9fd` / `#bd93f9` |
 
@@ -56,7 +56,7 @@
 git clone https://github.com/HecterF/siyuan-theme-dark-plus-opencode-dracula.git "<工作空间>/data/themes/dark+dracula"
 ```
 
-然后重启思源，在 **设置 → 外观** 中将深色和浅色主题都选择为 **Dark+ Dracula（暗色+ Dracula）**。
+然后重启思源，切换到深色模式，在 **设置 → 外观 → 深色主题** 中选择 **Dark+ Dracula（暗色+ Dracula）**。
 
 ## 打包发布
 

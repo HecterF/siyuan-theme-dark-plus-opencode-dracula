@@ -15,7 +15,7 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 
 - OpenCode Dracula colors for Markdown: headings, links, emphasis, strong text, inline code, blockquotes, horizontal rules and list markers
 - OpenCode Dracula syntax highlighting palette for code blocks (highlight.js)
-- Both dark and light modes
+- Dark mode only
 - Built on the Dark+ layout, list guides, heading numbering and other theme features
 - ANSI terminal rendering is available when using the full repository (requires `theme.js`); the bazaar `package.zip` excludes `theme.js` per SiYuan bazaar rules
 
@@ -31,7 +31,7 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 | Blockquotes | `#6272a4`, italic |
 | Horizontal rule / borders | `#6272a4` |
 | Unordered / ordered list markers | `#bd93f9` / `#8be9fd` |
-| Code block background (dark / light) | `#282a36` / `#f8f8f2` |
+| Code block background | `#282a36` |
 | Comments / keywords / strings | `#6272a4` / `#ff79c6` / `#f1fa8c` |
 | Functions / types / constants | `#50fa7b` / `#8be9fd` / `#bd93f9` |
 
@@ -56,7 +56,7 @@ For local development with the optional `theme.js` functionality (including ANSI
 git clone https://github.com/HecterF/siyuan-theme-dark-plus-opencode-dracula.git "<workspace>/data/themes/dark+dracula"
 ```
 
-Then restart SiYuan and choose **Dark+ Dracula** in **Settings → Appearance** for both light and dark themes.
+Then restart SiYuan, switch to dark mode, and choose **Dark+ Dracula** under **Settings → Appearance → Dark Theme**.
 
 ## Building the Release Package
 
