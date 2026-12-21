@@ -129,9 +129,9 @@
   --custom-matched-keyword-color: #0724ff;
   --custom-matched-keyword-background-color: #001aff;
   /* 修改标记背景颜色与字体颜色 | Mark background and text colors */
-  --b3-protyle-inline-mark-background: #caf701;
+  --b3-protyle-inline-mark-background: #3575F07A;
   --cusotm-span-mark-background-color: var(--b3-protyle-inline-mark-background);
-  --custom-span-mark-color: hsl(108, 87%, 51%);
+  --custom-span-mark-color: #41EF15;
   /* 👇👇👇 覆盖默认主题颜色 👇👇👇 */
   --b3-list-hover: #3f4041;
 }
