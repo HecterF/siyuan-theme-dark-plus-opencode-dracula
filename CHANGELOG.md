@@ -2,6 +2,10 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.11
+
+- Hide empty block placeholder hints (e.g. "这里是空的") with `content: none` and `display: none`
+
 ## 3.1.10
 
 - Integrate custom blockquote, callout text, task list, tab bar, document title and background image styles

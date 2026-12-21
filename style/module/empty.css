@@ -28,3 +28,13 @@
 .layout__center .layout__empty.b3-list .b3-list-item .b3-list-item__meta {
   margin-left: 1em;
 }
+/* 隐藏空行提示 | Hide empty block hints */
+.protyle-wysiwyg [data-node-id].p > [contenteditable][spellcheck]:empty::before,
+.protyle-wysiwyg [data-node-id][data-type="NodeHeading"] > [contenteditable][spellcheck]:empty::before,
+.protyle-wysiwyg [data-node-id].code-block > [contenteditable][spellcheck]:empty::before,
+.protyle-wysiwyg [data-node-id][data-subtype="t"].li > .p:nth-of-type(2) > [contenteditable][spellcheck]:empty::before,
+.protyle-wysiwyg [data-node-id][data-subtype="u"].li > .p:nth-of-type(2) > [contenteditable][spellcheck]:empty::before,
+.protyle-wysiwyg [data-node-id][data-subtype="o"].li > .p:nth-of-type(2) > [contenteditable][spellcheck]:empty::before {
+  content: none !important;
+  display: none !important;
+}
