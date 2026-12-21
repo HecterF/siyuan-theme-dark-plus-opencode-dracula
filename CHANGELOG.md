@@ -1570,7 +1570,7 @@
 - 添加块自定义属性样式 | Add block custom attribute styles.
   - `font-family`: 字体 | font.
   - `writing-mode`: 文本排版模式 | Text layout mode.
-- 使用文件 `/widgets/custom.js` 覆盖文件 `/appearance/themes/Dark+/script/module/config.js` 中的配置 | Use file `/widgets/custom.js` to overwrite the configuration in file `/appearance/themes/Dark+/script/module/config.js`.
+- 使用文件 `/widgets/custom.js` 覆盖文件 `/appearance/themes/dark+dracula/script/module/config.js` 中的配置 | Use file `/widgets/custom.js` to overwrite the configuration in file `/appearance/themes/dark+dracula/script/module/config.js`.
 - 使用快捷键 <kbd>F1</kbd> 渲染自定义块属性指定的样式 | Use the hot key <kbd>F1</kbd> to render the style specified by the custom block attribute.
 
 ## v0.2.0/2022-01-29
@@ -1657,7 +1657,7 @@
 - 修复悬浮预览窗口无法拖动的问题 | Fixed an issue where the hover preview window could not be dragged.
 - 修复窗口周围白色边框问题 | Fixed an issue with white borders around windows.
 - 高亮聚焦的侧边功能面板的标题栏 | Highlight the title bar of the focused side feature panel.
-- 令 `data/widgets/custom.css` 中自定义配置字段覆盖 `conf/appearance/themes/Dark+/style/module/config.css` 中对应的默认配置 | Cause the custom configuration field in file `data/widgets/custom.css` to override the default configuration in file `conf/appearance/themes/Dark+/style/module/config.css`.
+- 令 `data/widgets/custom.css` 中自定义配置字段覆盖 `conf/appearance/themes/dark+dracula/style/module/config.css` 中对应的默认配置 | Cause the custom configuration field in file `data/widgets/custom.css` to override the default configuration in file `conf/appearance/themes/dark+dracula/style/module/config.css`.
 - 完善配置选项示例 | Refine the configuration options for examples.
 - 将所有模块的引用 URL 设置为相对根目录路径 | Set the reference URL of all modules to a relative root path.
 

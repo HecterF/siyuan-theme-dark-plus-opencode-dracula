@@ -106,19 +106,19 @@
 ## 预览
 
 ![浅色-relative](./image/README/preview-light.png)
-![浅色-location](/appearance/themes/Dark+/image/README/preview-light.png)
+![浅色-location](/appearance/themes/dark+dracula/image/README/preview-light.png)
 
 ![深色-relative](./image/README/preview-dark.png)
-![深色-location](/appearance/themes/Dark+/image/README/preview-dark.png)
+![深色-location](/appearance/themes/dark+dracula/image/README/preview-dark.png)
 
 ![行级元素对齐-relative](./image/README/1647098220929.png)
-![行级元素对齐-location](/appearance/themes/Dark+/image/README/1647098220929.png)
+![行级元素对齐-location](/appearance/themes/dark+dracula/image/README/1647098220929.png)
 
 - 使用等宽字体时所有行内元素对齐
 - 行内元素样式适配所有字号
 
 ![列表缩进对齐-relative](./image/README/1647098536196.png)
-![列表缩进对齐-location](/appearance/themes/Dark+/image/README/1647098536196.png)
+![列表缩进对齐-location](/appearance/themes/dark+dracula/image/README/1647098536196.png)
 
 - 使用等宽字体时列表以 4 个半宽字符(2 个全宽字符)的宽度缩进
 - 列表缩进样式适配所有字号
@@ -593,10 +593,10 @@
 
 | 自定义配置文件                      | 说明                                                                                                |
 | :---------------------------------- | :-------------------------------------------------------------------------------------------------- |
-| `<工作空间>/data/widgets/custom.js` | 主题功能配置选项, 覆盖 `<工作空间>/conf/appearance/themes/Dark+/style/module/config.js` 中对应的值  |
-| 代码片段 `custom.css`               | 主题共用样式配置, 覆盖 `<工作空间>/conf/appearance/themes/Dark+/style/module/config.css` 中对应的值 |
-| 代码片段 `custom-light.css`         | 主题浅色样式配置, 覆盖 `<工作空间>/conf/appearance/themes/Dark+/style/config/light.css` 中对应的值  |
-| 代码片段 `custom-dark.css`          | 主题深色样式配置, 覆盖 `<工作空间>/conf/appearance/themes/Dark+/style/config/dark.css` 中对应的值   |
+| `<工作空间>/data/widgets/custom.js` | 主题功能配置选项, 覆盖 `<工作空间>/conf/appearance/themes/dark+dracula/style/module/config.js` 中对应的值  |
+| 代码片段 `custom.css`               | 主题共用样式配置, 覆盖 `<工作空间>/conf/appearance/themes/dark+dracula/style/module/config.css` 中对应的值 |
+| 代码片段 `custom-light.css`         | 主题浅色样式配置, 覆盖 `<工作空间>/conf/appearance/themes/dark+dracula/style/config/light.css` 中对应的值  |
+| 代码片段 `custom-dark.css`          | 主题深色样式配置, 覆盖 `<工作空间>/conf/appearance/themes/dark+dracula/style/config/dark.css` 中对应的值   |
 
 ### 配置示例
 

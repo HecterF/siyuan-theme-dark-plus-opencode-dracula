@@ -795,8 +795,8 @@ window.onload = () => {
             // REF [Monaco Editor 入门指南 - 知乎](https://zhuanlan.zhihu.com/p/88828576)
             require.config({
                 paths: {
-                    vs: '/appearance/themes/Dark+/app/editor/vs'
-                    // vs: '/appearance/themes/Dark+/script/test/monaco/0.33.0/dev/vs'
+                    vs: '/appearance/themes/dark+dracula/app/editor/vs'
+                    // vs: '/appearance/themes/dark+dracula/script/test/monaco/0.33.0/dev/vs'
                 },
             });
             require.config({

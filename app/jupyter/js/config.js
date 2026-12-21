@@ -13,8 +13,8 @@ const url = new URL(location.href);
 var config = {
     jupyter: {
         path: {
-            global: '/appearance/themes/Dark+/app/jupyter/settings-global.html',
-            document: '/appearance/themes/Dark+/app/jupyter/settings-document.html',
+            global: '/appearance/themes/dark+dracula/app/jupyter/settings-global.html',
+            document: '/appearance/themes/dark+dracula/app/jupyter/settings-document.html',
         },
         regs: {
             // mark: /((?=[\x21-\x7e]+)[^A-Za-z0-9])/g, // 匹配英文符号
@@ -146,7 +146,7 @@ var config = {
             siyuan: {
                 style: {
                     id: 'app-jupyter-style',
-                    href: '/appearance/themes/Dark+/app/jupyter/css/jupyter.css',
+                    href: '/appearance/themes/dark+dracula/app/jupyter/css/jupyter.css',
                 },
             }
         },

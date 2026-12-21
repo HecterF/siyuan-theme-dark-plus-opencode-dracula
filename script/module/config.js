@@ -1008,7 +1008,7 @@ const config = {
                 enable: false,
                 main: {
                     enable: false,
-                    url: '/appearance/themes/Dark+/app/jupyter/js/run.js',
+                    url: '/appearance/themes/dark+dracula/app/jupyter/js/run.js',
                     options: {
                         type: 'module',
                         name: 'ui',
@@ -1016,7 +1016,7 @@ const config = {
                 },
                 import: {
                     enable: false,
-                    url: '/appearance/themes/Dark+/app/jupyter/js/import.js',
+                    url: '/appearance/themes/dark+dracula/app/jupyter/js/import.js',
                     options: {
                         type: 'module',
                         name: 'ui',

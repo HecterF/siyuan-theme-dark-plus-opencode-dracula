@@ -106,19 +106,19 @@ It is now on the shelves of the [Siyuan Notes Community Bazaar](https://github.c
 ## PREVIEW
 
 ![light-relative](./image/README/preview-light.png)
-![light-location](/appearance/themes/Dark+/image/README/preview-light.png)
+![light-location](/appearance/themes/dark+dracula/image/README/preview-light.png)
 
 ![dark-relative](./image/README/preview-dark.png)
-![dark-location](/appearance/themes/Dark+/image/README/preview-dark.png)
+![dark-location](/appearance/themes/dark+dracula/image/README/preview-dark.png)
 
 ![row-level element alignment-relative](./image/README/1647098220929.png)
-![row-level element alignment-location](/appearance/themes/Dark+/image/README/1647098220929.png)
+![row-level element alignment-location](/appearance/themes/dark+dracula/image/README/1647098220929.png)
 
 - All inline elements are aligned when using a equal font.
 - Inline element styles are adapted to all font sizes.
 
 ![List indentation alignment-relative](./image/README/1647098536196.png)
-![List indentation alignment-location](/appearance/themes/Dark+/image/README/1647098536196.png)
+![List indentation alignment-location](/appearance/themes/dark+dracula/image/README/1647098536196.png)
 
 - When using a equal font, list indentation is 4 half-width characters (2 full-width characters).
 - List indentation styles are adapted to all font sizes.
@@ -593,10 +593,10 @@ PS: The table is generated automatically using [All Contributors · GitHub](http
 
 | Custom configuration files           | Product                                                                                                                                                   |
 | :----------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `<workspace>/data/widgets/custom.js` | Theme feature configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/Dark+/style/module/config.js`           |
-| Code Snippet `custom.css`            | Themes share style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/Dark+/style/module/config.css`     |
-| Code Snippet `custom-light.css`      | Theme light color style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/Dark+/style/config/light.css` |
-| Code Snippet `custom-dark.css`       | Theme dark config style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/Dark+/style/color/dark.css`   |
+| `<workspace>/data/widgets/custom.js` | Theme feature configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/dark+dracula/style/module/config.js`           |
+| Code Snippet `custom.css`            | Themes share style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/dark+dracula/style/module/config.css`     |
+| Code Snippet `custom-light.css`      | Theme light color style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/dark+dracula/style/config/light.css` |
+| Code Snippet `custom-dark.css`       | Theme dark config style configuration, which overwrites the corresponding value in file `<workspace>/conf/appearance/themes/dark+dracula/style/color/dark.css`   |
 
 ### CONFIG EXAMPLE
 
