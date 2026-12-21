@@ -32,7 +32,8 @@
   --custom-dracula-diff-add-background: #1a3a1a;
   --custom-dracula-diff-delete-background: #3a1a1a;
   /* OpenCode Dracula Markdown 渲染 | OpenCode Dracula markdown rendering */
-  --custom-markdown-text-color: var(--custom-dracula-text);
+  /* 普通文本颜色 | Normal text color */
+  --custom-markdown-text-color: #dadada;
   --custom-block-code-background-color: var(--custom-dracula-background);
   --custom-block-quote-color: var(--custom-dracula-comment);
   --custom-line-color: var(--custom-dracula-comment);

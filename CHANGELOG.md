@@ -2,6 +2,10 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.9
+
+- Change normal Markdown text color to `#dadada`
+
 ## 3.1.8
 
 - Change display name to `dark+dracula`

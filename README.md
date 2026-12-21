@@ -23,6 +23,7 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 
 | Element | Color |
 | --- | --- |
+| Normal text | `#dadada` |
 | Headings | `#bd93f9` |
 | Links / hover | `#ff79c6` / `#8be9fd` |
 | Inline code | `#50fa7b` on Dracula background |
