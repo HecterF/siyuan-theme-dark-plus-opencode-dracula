@@ -21,6 +21,13 @@
   /* 表头 */
   background-color: var(--custom-block-table-thead-background-color);
 }
+.b3-typography table thead th,
+.protyle-wysiwyg table thead th,
+.b3-typography table thead td,
+.protyle-wysiwyg table thead td {
+  /* 表头文字颜色 */
+  color: var(--custom-dracula-purple);
+}
 .b3-typography table thead tr,
 .protyle-wysiwyg table thead tr {
   /* 表头行 */
