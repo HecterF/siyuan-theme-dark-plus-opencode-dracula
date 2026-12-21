@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./icon.png" width="128" height="128" alt="Dark+ Dracula 图标">
 
-# Dark+ Dracula（暗色+ Dracula）
+# dark+dracula
 
 基于 [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) 修改的思源笔记主题，采用 OpenCode Dracula 配色渲染 Markdown 文本与代码语法高亮。
 
@@ -39,7 +39,7 @@
 
 ### 思源社区集市
 
-上架后可在思源社区集市中搜索 **Dark+ Dracula** 安装。
+上架后可在思源社区集市中搜索 **dark+dracula** 安装。
 
 ### 手动安装
 
@@ -56,7 +56,7 @@
 git clone https://github.com/HecterF/siyuan-theme-dark-plus-opencode-dracula.git "<工作空间>/data/themes/dark+dracula"
 ```
 
-然后重启思源，切换到深色模式，在 **设置 → 外观 → 深色主题** 中选择 **Dark+ Dracula（暗色+ Dracula）**。
+然后重启思源，切换到深色模式，在 **设置 → 外观 → 深色主题** 中选择 **dark+dracula**。
 
 ## 打包发布
 

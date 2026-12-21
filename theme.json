@@ -2,7 +2,7 @@
   "name": "dark+dracula",
   "author": "HecterF",
   "url": "https://github.com/HecterF/siyuan-theme-dark-plus-opencode-dracula",
-  "version": "3.1.7",
+  "version": "3.1.8",
   "minAppVersion": "3.8.10",
   "keywords": [
     "暗",
@@ -23,9 +23,9 @@
     "dark"
   ],
   "displayName": {
-    "default": "Dark+ Dracula",
-    "zh-CN": "暗色+ Dracula",
-    "zh-TW": "暗色+ Dracula"
+    "default": "dark+dracula",
+    "zh-CN": "dark+dracula",
+    "zh-TW": "dark+dracula"
   },
   "description": {
     "default": "A dark-mode SiYuan theme based on Dark+ with OpenCode Dracula Markdown colors and syntax highlighting",

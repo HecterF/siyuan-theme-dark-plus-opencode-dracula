@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./icon.png" width="128" height="128" alt="Dark+ Dracula icon">
 
-# Dark+ Dracula
+# dark+dracula
 
 A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus), restyled with the OpenCode Dracula palette for Markdown rendering and code syntax highlighting.
 
@@ -39,7 +39,7 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 
 ### SiYuan Bazaar
 
-Search for **Dark+ Dracula** in the SiYuan community bazaar (after the package is listed).
+Search for **dark+dracula** in the SiYuan community bazaar (after the package is listed).
 
 ### Manual Installation
 
@@ -56,7 +56,7 @@ For local development with the optional `theme.js` functionality (including ANSI
 git clone https://github.com/HecterF/siyuan-theme-dark-plus-opencode-dracula.git "<workspace>/data/themes/dark+dracula"
 ```
 
-Then restart SiYuan, switch to dark mode, and choose **Dark+ Dracula** under **Settings → Appearance → Dark Theme**.
+Then restart SiYuan, switch to dark mode, and choose **dark+dracula** under **Settings → Appearance → Dark Theme**.
 
 ## Building the Release Package
 
