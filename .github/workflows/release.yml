@@ -1,0 +1,75 @@
+name: Release
+
+# 推送 v* tag 时自动构建并发布：
+# 1. 为当前 tag 创建/更新对应版本的 Release；
+# 2. 用同一个包同步更新滚动的 `latest` Release；
+# 3. 清理旧版本，仅保留最近 5 个版本的 Release。
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # gh release create --generate-notes 需要完整历史与 tag
+          fetch-depth: 0
+
+      - name: Build package
+        run: bash package.sh
+
+      - name: Publish versioned release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" package.zip --clobber
+          else
+            gh release create "$TAG" package.zip \
+              --title "$TAG" \
+              --generate-notes \
+              --latest=false
+          fi
+
+      - name: Update rolling latest release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          notes="Rolling release，始终包含最新版本的安装包（当前为 \`${TAG}\`）。"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest package.zip --clobber
+            gh release edit latest --title "Latest" --notes "$notes" --latest
+          else
+            gh release create latest package.zip \
+              --title "Latest" \
+              --notes "$notes" \
+              --latest
+          fi
+
+      - name: Prune old releases (keep latest 5 versions)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          KEEP: "5"
+        run: |
+          gh release list --limit 200 --exclude-drafts \
+            --json tagName,publishedAt \
+            --jq "sort_by(.publishedAt) | reverse | map(select(.tagName != \"latest\")) | .[${KEEP}:] | .[].tagName" |
+          while IFS= read -r tag; do
+            [ -z "$tag" ] && continue
+            echo "Deleting old release: $tag"
+            # --cleanup-tag 会同时删除对应 Git tag；若想保留 tag，去掉此参数即可
+            gh release delete "$tag" --cleanup-tag --yes
+          done
