@@ -5,6 +5,7 @@ This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyu
 ## 3.1.11
 
 - Hide empty block placeholder hints (e.g. "这里是空的") with `content: none` and `display: none`
+- Keep mark text visible by default instead of hiding it until hover; text is only masked in `card__block--hidemark` review mode
 
 ## 3.1.10
 

@@ -15,15 +15,11 @@
   transition: all 200ms linear 0ms;
 }
 .card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] mark,
-.card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] span[data-type~=mark],
-.protyle-wysiwyg [data-node-id] mark:not(:hover),
-.protyle-wysiwyg [data-node-id] span[data-type~=mark]:not(:hover) {
+.card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] span[data-type~=mark] {
   color: transparent;
 }
 .card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] mark[style],
-.card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] span[data-type~=mark][style],
-.protyle-wysiwyg [data-node-id] mark:not(:hover)[style],
-.protyle-wysiwyg [data-node-id] span[data-type~=mark]:not(:hover)[style] {
+.card__block.card__block--hidemark .protyle-wysiwyg [data-node-id] span[data-type~=mark][style] {
   color: transparent !important;
 }
 .card__block:not(.card__block--hidemark) .protyle-wysiwyg [data-node-id] mark:not([style]),
