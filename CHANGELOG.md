@@ -2,6 +2,10 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.14
+
+- Compress `preview.png` (resized to 1360x727, palette-optimized, under 512KB) so the bazaar package check passes
+
 ## 3.1.13
 
 - Update theme preview image to a real SiYuan workspace screenshot with the dark+dracula theme applied
