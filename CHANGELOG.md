@@ -2,7 +2,7 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
-## 3.1.17
+## 3.1.18
 
 - Recolor code blocks to match the Obsidian default dark theme editing-view (CodeMirror) palette: background `#232323`, normal `#dadada`, comments `#666666` (upright), keywords `#fa99cd`, functions/types/properties/builtins `#e0de71`, variables/parameters/links `#53dfdd`, numbers `#a882ff`, strings/regex/selectors `#44cf6e`, operators/tags `#fb464c`, punctuation `#b3b3b3`; definition names, literals and symbols stay at normal text color
 - Cover the full highlight.js syntax scope set (including `char.escape_`, `meta-keyword`, `meta-string`, `pattern-match`, `typing`, `constructor`, `module`, `module-access`, `title.function_.invoke__`, `title.hljs-function`, `keyword.hljs-atrule`)
