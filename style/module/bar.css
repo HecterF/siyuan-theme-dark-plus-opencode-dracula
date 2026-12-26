@@ -195,6 +195,10 @@ body:not(.body--win32) #toolbar:not(.toolbar--browser) {
   padding: 0;
   line-height: normal;
 }
+/* 适配 color-icon 图标包: 其 iconTerminal 内置深色填充 #262626, 深色主题下反色显示 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barCommand > svg {
+  filter: invert(1);
+}
 .toolbar__window #windowControls .toolbar__item,
 #toolbar #windowControls .toolbar__item {
   margin: 0;

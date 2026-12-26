@@ -228,6 +228,11 @@ body.body--window {
     }
 }
 
+/* 适配 color-icon 图标包: 其 iconTerminal 内置深色填充 #262626, 深色主题下反色显示 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barCommand > svg {
+    filter: invert(1);
+}
+
 /* 被激活的控件 */
 .block__icon--active,
 .toolbar__item--active {
