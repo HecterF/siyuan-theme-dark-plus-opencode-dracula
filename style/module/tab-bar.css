@@ -15,7 +15,7 @@
   flex: none;
   background-color: transparent;
   margin: 2px;
-  border: 2px solid var(--b3-list-hover);
+  border: 2px solid var(--custom-tab-bar-item-color);
   border-radius: var(--custom-border-radius);
   box-shadow: none !important;
   min-height: var(--custom-tab-bar-min-height);
@@ -62,8 +62,8 @@
 }
 .layout-tab-bar .item.item--focus {
   /* 被选中的页签项 */
-  background-color: var(--b3-list-hover);
-  border-color: var(--b3-list-hover);
+  background-color: var(--custom-tab-bar-item-color);
+  border-color: var(--custom-tab-bar-item-color);
   border-bottom-color: var(--custom-striking-color);
 }
 .layout-tab-bar .item.item--focus::after {
@@ -71,7 +71,7 @@
   display: none;
 }
 .layout-tab-bar .item.item--focus + .item {
-  border-left-color: var(--b3-list-hover);
+  border-left-color: var(--custom-tab-bar-item-color);
 }
 .layout__wnd--active .layout-tab-bar .item.item--focus,
 .b3-dialog__container .layout-tab-bar .item.item--focus {
