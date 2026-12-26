@@ -80,6 +80,11 @@
   color: var(--b3-theme-primary-lighter) !important;
   text-decoration: line-through;
   opacity: var(--custom-list-task-done-opacity);
+  font-weight: normal !important;
+}
+/* 已完成任务列表项取消加粗, 取消勾选后由原内容样式恢复 */
+.protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not(.list):not([data-subtype="t"]) :is(strong, span[data-type~=strong]) {
+  font-weight: normal !important;
 }
 /* 只匹配父任务直接内容，不影响嵌套子任务 */
 .protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not([data-subtype="t"]) mark:not([style]),

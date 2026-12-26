@@ -228,6 +228,24 @@ body.body--window {
     }
 }
 
+/* 适配 color-icon 图标包: 顶部工具栏图标内置深色填充, 深色主题下反色并保持色相
+ * 排除 color-icon 缺失而回退到 litheness(currentColor) 的同步/日记按钮, 以及内联 path 的插件图标 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #toolbar .toolbar__item:not(#barSync):not(#barDailyNote):not(#barMainMenu) > svg:has(> use) {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+/* 主菜单下拉箭头使用轻量细线 > 箭头, 替代 color-icon 的实心三角形 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barMainMenu > svg {
+    filter: none;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barMainMenu > svg > use {
+    display: none;
+}
+
 /* 被激活的控件 */
 .block__icon--active,
 .toolbar__item--active {

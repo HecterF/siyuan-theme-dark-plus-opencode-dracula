@@ -11,11 +11,11 @@
   flex-wrap: var(--custom-tab-bar-flex-wrap);
 }
 .layout-tab-bar .item {
-  /* 页签项 */
+  /* 页签项: !important 用于覆盖内置主题对钉住页签的深灰背景 */
   flex: none;
-  background-color: transparent;
+  background-color: var(--custom-tab-bar-item-color) !important;
   margin: 2px;
-  border: 2px solid var(--b3-list-hover);
+  border: 2px solid var(--custom-tab-bar-item-color);
   border-radius: var(--custom-border-radius);
   box-shadow: none !important;
   min-height: var(--custom-tab-bar-min-height);
@@ -60,10 +60,14 @@
   color: var(--b3-theme-surface);
   background-color: var(--b3-theme-on-surface);
 }
+.layout-tab-bar .item:not(.item--readonly):hover {
+  /* 鼠标悬浮页签项: 保持淡透明灰, 避免内置深灰背景 */
+  background-color: var(--custom-tab-bar-item-color) !important;
+}
 .layout-tab-bar .item.item--focus {
   /* 被选中的页签项 */
-  background-color: var(--b3-list-hover);
-  border-color: var(--b3-list-hover);
+  background-color: var(--custom-tab-bar-item-color) !important;
+  border-color: var(--custom-tab-bar-item-color);
   border-bottom-color: var(--custom-striking-color);
 }
 .layout-tab-bar .item.item--focus::after {
@@ -71,7 +75,7 @@
   display: none;
 }
 .layout-tab-bar .item.item--focus + .item {
-  border-left-color: var(--b3-list-hover);
+  border-left-color: var(--custom-tab-bar-item-color);
 }
 .layout__wnd--active .layout-tab-bar .item.item--focus,
 .b3-dialog__container .layout-tab-bar .item.item--focus {
@@ -101,10 +105,15 @@
 }
 .layout-tab-bar .item.item--readonly {
   /* 页签栏控件 */
+  background-color: transparent !important;
   padding: 0;
 }
 .layout-tab-bar .item.item--readonly .block__icon {
   margin: 0 4px;
+}
+/* 适配 color-icon 图标包: 页签栏控件图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .layout-tab-bar--readonly .block__icon > svg {
+  filter: invert(1) hue-rotate(180deg);
 }
 .layout-tab-bar.layout-tab-bar--readonly {
   /* 控件组 */

@@ -381,3 +381,17 @@
   border-width: var(--custom-popover-menu-outline-width);
   border-style: var(--custom-popover-menu-outline-style);
 }
+/* 适配 color-icon 图标包: 菜单项图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-menu .b3-menu__item > svg {
+  filter: invert(1) hue-rotate(180deg);
+}
+/* 使用细线 > 箭头替代 color-icon 的实心三角形子菜单箭头 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-menu .b3-menu__item > svg.b3-menu__icon--small {
+  filter: none;
+  background-color: var(--b3-menu-icon-color, var(--b3-theme-on-surface));
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-menu .b3-menu__item > svg.b3-menu__icon--small > use {
+  display: none;
+}
