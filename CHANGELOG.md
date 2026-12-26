@@ -2,6 +2,13 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.17
+
+- Recolor code blocks to match the Obsidian default dark theme reading-view (Prism) palette: background `#232323`, normal `#dadada`, comments `#666666`, keywords `#fa99cd`, functions/types `#e0de71`, properties/variables `#53dfdd`, values/numbers `#a882ff`, strings `#44cf6e`, operators/tags `#fb464c`, important/regex `#e9973f`, punctuation `#b3b3b3`
+- Cover all highlight.js syntax scopes (including `char.escape_`, `meta-keyword`, `meta-string`, `pattern-match`, `typing`, `constructor`, `module`, `module-access`, `title.function_.invoke__`, `title.hljs-function`, `keyword.hljs-atrule`)
+- Remove italic styling from code comments to match Obsidian's default theme
+- Keep the rest of the Dracula Markdown colors unchanged
+
 ## 3.1.16
 
 - Hide the block gutter insert line and `+` button for task list items so clicking a task checkbox does not accidentally insert a new task

@@ -14,7 +14,7 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 ## Features
 
 - OpenCode Dracula colors for Markdown: headings, links, emphasis, strong text, inline code, blockquotes, horizontal rules and list markers
-- OpenCode Dracula syntax highlighting palette for code blocks (highlight.js)
+- Code block syntax highlighting follows the Obsidian default dark theme reading-view (Prism) palette, covering the full highlight.js syntax scope set
 - Dark mode only
 - Built on the Dark+ layout, list guides, heading numbering and other theme features
 - ANSI terminal rendering is available when using the full repository (requires `theme.js`); the bazaar `package.zip` excludes `theme.js` per SiYuan bazaar rules
@@ -27,15 +27,21 @@ A SiYuan theme based on [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-da
 | Headings (h1 / h2 / h3 / h4 / h5-h6) | `#3cd1b1` / `#61AFEF` / `#C1E8D8` / `#AAD2FC` / `#bd93f9` |
 | Table header text | `#bd93f9` |
 | Links / hover | `#ff79c6` / `#8be9fd` |
-| Inline code | `#50fa7b` on Dracula background |
+| Inline code | `#50fa7b` on `#232323` background |
 | Bold text | `#ffb86c` |
 | Emphasis | `#f1fa8c` |
 | Blockquotes | `#6272a4`, italic |
 | Horizontal rule / borders | `#6272a4` |
 | Unordered / ordered list markers | `#bd93f9` / `#8be9fd` |
-| Code block background | `#282a36` |
-| Comments / keywords / strings | `#6272a4` / `#ff79c6` / `#f1fa8c` |
-| Functions / types / constants | `#50fa7b` / `#8be9fd` / `#bd93f9` |
+| Code block background | `#232323` |
+| Code block normal text / punctuation | `#dadada` / `#b3b3b3` |
+| Code block comments (upright) | `#666666` |
+| Code block keywords / strings | `#fa99cd` / `#44cf6e` |
+| Code block functions / types | `#e0de71` |
+| Code block properties / variables | `#53dfdd` |
+| Code block values / numbers / constants | `#a882ff` |
+| Code block operators / tags | `#fb464c` |
+| Code block regex / important | `#e9973f` |
 
 ## Installation
 
