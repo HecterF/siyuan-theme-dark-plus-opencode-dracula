@@ -99,3 +99,14 @@
         }
     }
 }
+
+/* 适配 color-icon 图标包: 面包屑项与箭头图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .protyle-breadcrumb__bar .protyle-breadcrumb__item > svg,
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .protyle-breadcrumb__bar .protyle-breadcrumb__arrow > svg {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+/* 深色主题下当前面包屑项文字使用高对比度颜色, 兼容未定义 --b3-theme-primary-text 的版本 */
+:root[data-theme-mode="dark"] .protyle-breadcrumb__bar .protyle-breadcrumb__item--active {
+    color: var(--b3-theme-primary-text, var(--custom-dracula-cyan));
+}
