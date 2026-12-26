@@ -200,6 +200,16 @@ body:not(.body--win32) #toolbar:not(.toolbar--browser) {
 :root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #toolbar .toolbar__item:not(#barSync):not(#barDailyNote) > svg:has(> use) {
   filter: invert(1) hue-rotate(180deg);
 }
+/* 主菜单下拉箭头使用轻量细线 > 箭头, 替代 color-icon 的实心三角形 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barMainMenu > svg {
+  filter: none;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barMainMenu > svg > use {
+  display: none;
+}
 .toolbar__window #windowControls .toolbar__item,
 #toolbar #windowControls .toolbar__item {
   margin: 0;
