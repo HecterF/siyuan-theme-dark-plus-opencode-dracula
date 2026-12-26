@@ -2,6 +2,10 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.16
+
+- Hide the block gutter insert line and `+` button for task list items so clicking a task checkbox does not accidentally insert a new task
+
 ## 3.1.15
 
 - Soften the active and pinned tab bar background with a dedicated subtle translucent gray

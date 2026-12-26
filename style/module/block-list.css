@@ -82,6 +82,12 @@
   opacity: var(--custom-list-task-done-opacity);
   font-weight: normal !important;
 }
+/* 任务列表项块标：隐藏边缘插入框线与 + 号，避免点击任务复选框时误触新建任务 */
+.protyle-gutters:has(> button[data-type="NodeListItem"][data-subtype="t"]) > .protyle-gutters__line,
+.protyle-gutters:has(> button[data-type="NodeListItem"][data-subtype="t"]) > .protyle-gutters__plus {
+  display: none !important;
+  pointer-events: none !important;
+}
 /* 已完成任务列表项取消加粗, 取消勾选后由原内容样式恢复 */
 .protyle-wysiwyg [data-node-id].li.protyle-task--done > [data-node-id]:not(.list):not([data-subtype="t"]) :is(strong, span[data-type~=strong]) {
   font-weight: normal !important;
