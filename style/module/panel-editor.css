@@ -118,3 +118,7 @@
   padding-left: var(--custom-editor-padding-left) !important;
   padding-right: var(--custom-editor-padding-right) !important;
 }
+/* 适配 color-icon 图标包: 浮动工具栏图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .protyle-toolbar svg {
+  filter: invert(1) hue-rotate(180deg);
+}
