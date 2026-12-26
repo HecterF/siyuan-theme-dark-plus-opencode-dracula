@@ -151,3 +151,8 @@
         flex: 0;
     }
 }
+
+/* 适配 color-icon 图标包: 页签栏控件图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .layout-tab-bar--readonly .block__icon > svg {
+    filter: invert(1) hue-rotate(180deg);
+}
