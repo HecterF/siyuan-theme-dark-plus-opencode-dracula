@@ -1,8 +1,8 @@
 name: Release
 
 # 推送 v* tag 时自动构建并发布：
-# 1. 为当前 tag 创建/更新对应版本的 Release；
-# 2. 用同一个包同步更新滚动的 `latest` Release；
+# 1. 为当前 tag 创建/更新对应版本的 Release，并标记为 GitHub 的 Latest；
+# 2. 用同一个包同步更新滚动的 `latest` Release（仅作固定下载入口，不占用 Latest 标记）；
 # 3. 清理旧版本，仅保留最近 5 个版本的 Release。
 on:
   push:
@@ -36,11 +36,12 @@ jobs:
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" package.zip --clobber
+            gh release edit "$TAG" --latest
           else
             gh release create "$TAG" package.zip \
               --title "$TAG" \
               --generate-notes \
-              --latest=false
+              --latest
           fi
 
       - name: Update rolling latest release
@@ -51,12 +52,14 @@ jobs:
           notes="Rolling release，始终包含最新版本的安装包（当前为 \`${TAG}\`）。"
           if gh release view latest >/dev/null 2>&1; then
             gh release upload latest package.zip --clobber
-            gh release edit latest --title "Latest" --notes "$notes" --latest
+            # 不要加 --latest：gh release edit 不会刷新 published_at，
+            # 若让它占用 Latest 标记，仓库首页会一直显示旧的发布时间。
+            gh release edit latest --title "Latest (rolling)" --notes "$notes"
           else
             gh release create latest package.zip \
-              --title "Latest" \
+              --title "Latest (rolling)" \
               --notes "$notes" \
-              --latest
+              --latest=false
           fi
 
       - name: Prune old releases (keep latest 5 versions)
