@@ -34,6 +34,10 @@ body > .fn__flex-1 {
   outline: 1px solid var(--b3-theme-on-surface-light);
   background-color: var(--b3-theme-background-light);
 }
+/* 适配 color-icon 图标包: 列表展开/折叠箭头内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-list-item__toggle > svg {
+  filter: invert(1) hue-rotate(180deg);
+}
 /* 悬浮提示 */
 .tooltip {
   word-wrap: normal;
