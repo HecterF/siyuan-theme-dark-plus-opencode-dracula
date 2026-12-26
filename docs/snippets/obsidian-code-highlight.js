@@ -97,6 +97,47 @@
     node.parentNode.replaceChild(template.content, node);
   }
 
+  function mergeAdjacentText(node) {
+    var child = node.firstChild;
+    while (child) {
+      if (child.nodeType === 1) {
+        mergeAdjacentText(child);
+      } else if (child.nodeType === 3 && child.nextSibling && child.nextSibling.nodeType === 3) {
+        child.nodeValue += child.nextSibling.nodeValue;
+        node.removeChild(child.nextSibling);
+        continue;
+      }
+      child = child.nextSibling;
+    }
+  }
+
+  function absorbShellOptionSpans(root) {
+    var spans = Array.prototype.slice.call(
+      root.querySelectorAll(".hljs-built_in, .hljs-keyword, .hljs-literal")
+    );
+    spans.forEach(function (span) {
+      var prev = span.previousSibling;
+      if (!prev || prev.nodeType !== 3) {
+        return;
+      }
+      var text = prev.nodeValue;
+      var match = /(-{1,2})$/.exec(text);
+      if (!match) {
+        return;
+      }
+      var hyphens = match[1];
+      var cut = text.length - hyphens.length;
+      if (cut > 0 && /[A-Za-z0-9_-]/.test(text.charAt(cut - 1))) {
+        return;
+      }
+      prev.nodeValue = text.slice(0, cut);
+      var option = document.createElement("span");
+      option.className = "hljs-option";
+      option.textContent = hyphens + span.textContent;
+      span.parentNode.replaceChild(option, span);
+    });
+  }
+
   function scanPlainText(text, prefix, options) {
     var out = "";
     var index = 0;
@@ -114,7 +155,8 @@
           optionRe.lastIndex = index;
           match = optionRe.exec(text);
           if (match) {
-            out += '<span class="hljs-attr">' + escapeHtml(match[0]) + "</span>";
+            out += '<span class="' + (options.attributeClass || "hljs-attr") + '">' +
+              escapeHtml(match[0]) + "</span>";
             index = optionRe.lastIndex;
             continue;
           }
@@ -233,6 +275,7 @@
         element.classList.add("hljs-keyword");
       });
     } else if (kind === "bash") {
+      absorbShellOptionSpans(root);
       Array.prototype.forEach.call(root.querySelectorAll(".hljs-built_in"), function (element) {
         var word = element.textContent;
         if (SHELL_KEYWORDS[word]) {
@@ -292,6 +335,7 @@
         }
       });
     }
+    mergeAdjacentText(root);
   }
 
   function jsDefContext(line) {
@@ -380,6 +424,7 @@
           operatorSource: SHELL_OPERATORS,
           wrapNumbers: true,
           matchAttribute: true,
+          attributeClass: "hljs-option",
           classifyIdent: function (word) {
             if (SHELL_KEYWORDS[word]) return "hljs-keyword";
             if (SHELL_BUILTINS[word]) return "hljs-built_in";

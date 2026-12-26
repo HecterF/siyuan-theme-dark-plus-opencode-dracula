@@ -8,6 +8,7 @@ This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyu
 - Cover the full highlight.js syntax scope set (including `char.escape_`, `meta-keyword`, `meta-string`, `pattern-match`, `typing`, `constructor`, `module`, `module-access`, `title.function_.invoke__`, `title.hljs-function`, `keyword.hljs-atrule`)
 - Remove italic styling from code comments to match Obsidian's default theme
 - Color inherited class names (`hljs-title.class_.inherited__`) as properties and CSS attribute selectors (`hljs-selector-attr`) as tags to match the Obsidian editing view
+- Color Bash option flags (e.g. `-k`, `-X`, `--help`, `--version`) with a dedicated `.hljs-option` property cyan, keeping executable commands yellow in the optional JS snippet
 - Keep the rest of the Dracula Markdown colors unchanged
 
 ## 3.1.16
