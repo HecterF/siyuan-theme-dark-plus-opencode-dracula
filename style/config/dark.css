@@ -32,7 +32,7 @@
   --custom-dracula-diff-add-background: #1a3a1a;
   --custom-dracula-diff-delete-background: #3a1a1a;
 
-  /* Obsidian 代码块调色板 (阅读视图 / Prism 语义) | Obsidian code block palette (reading view / Prism semantics) */
+  /* Obsidian 代码块调色板 (编辑视图 / CodeMirror 语义) | Obsidian code block palette (editing view / CodeMirror semantics) */
   --custom-code-background: #232323;
   --custom-code-normal: #dadada;
   --custom-code-comment: #666666;

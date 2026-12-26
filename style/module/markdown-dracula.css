@@ -1,6 +1,6 @@
 /* OpenCode Dracula Markdown 渲染与代码块高亮
- * 代码块配色参照 Obsidian 默认暗色主题（阅读视图 / Prism 语义）
- * Code block colors follow the Obsidian default dark theme (reading view / Prism semantics)
+ * 代码块配色参照 Obsidian 默认暗色主题（编辑视图 / CodeMirror 语义）
+ * Code block colors follow the Obsidian default dark theme (editing view / CodeMirror semantics)
  */
 
 /* Markdown 基础文本颜色 */
@@ -49,120 +49,114 @@
   color: var(--custom-code-normal);
 }
 
-/* ===== 代码高亮: Obsidian 阅读视图 (Prism) 语义映射 ===== */
+/* ===== 代码高亮: Obsidian 编辑视图 (CodeMirror) 语义映射 ===== */
 
-/* 注释 / 文档标记 / meta */
+/* 注释 / 文档标记 / meta（CodeMirror: comment, meta） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-comment,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-quote,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-doctag,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta {
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta .hljs-keyword,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta-keyword {
   color: var(--custom-code-comment);
 }
 
-/* meta 内部关键字与字符串 */
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta .hljs-keyword,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta-keyword {
-  color: var(--custom-code-keyword);
-}
-
+/* meta 内字符串（CodeMirror: string） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta .hljs-string,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-meta-string {
   color: var(--custom-code-string);
 }
 
-/* 关键字 */
+/* 关键字（CodeMirror: keyword） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-keyword,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-keyword.hljs-atrule,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-template-tag,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-pattern-match {
   color: var(--custom-code-keyword);
 }
 
-/* 函数 / 类型 / 类名 / 内置对象 / at-rule（Prism: function / builtin / class-name / atrule） */
+/* 类型 / 内置对象 / 属性 / CSS 属性（CodeMirror: type, builtin, property, attribute） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-built_in,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-type,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_.inherited__,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_.invoke__,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.hljs-function,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-keyword.hljs-atrule,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-property,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attr,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attribute,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-attr,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-constructor,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-typing,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-module {
   color: var(--custom-code-function);
 }
 
-/* 字符串 / 字符 / CSS 选择器（Prism: string / char / selector） */
+/* 变量 / 参数 / 链接 / 调用名 / 伪类（CodeMirror: variable, variable-2, variable-3, link） */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.language_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.constant_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-params,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-link,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-template-variable,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-module-access,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-subst,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_.invoke__,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-pseudo {
+  color: var(--custom-code-property);
+}
+
+/* 数字（CodeMirror: number） */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-number {
+  color: var(--custom-code-value);
+}
+
+/* 字符串 / 正则 / 字符 / 选择器 class 与 id / diff 新增（CodeMirror: string, string-2, qualifier） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-string,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-char.escape_,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-tag,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-id,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-regexp,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-class,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-attr,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-pseudo,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-id,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-addition {
   color: var(--custom-code-string);
 }
 
-/* 属性 / 变量 / 参数 / 链接（Prism: property / variable / parameter / url） */
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.language_,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-property,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attr,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-attribute,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-params,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-link,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-template-variable,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-module-access {
-  color: var(--custom-code-property);
-}
-
-/* 值 / 数字 / 布尔 / 字面量（Prism: value / number / boolean） */
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-number,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-literal {
-  color: var(--custom-code-value);
-}
-
-/* 嵌套在 literal 内的关键字（如 JSON 的 true/false）继承字面量颜色 */
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-literal .hljs-keyword {
-  color: inherit;
-}
-
-/* 标签 / 符号 / 常量（Prism: tag / symbol / constant / deleted） */
+/* 标签 / 选择器标签 / diff 删除（CodeMirror: tag） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-tag,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-name,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-symbol,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-variable.constant_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-selector-tag,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-deletion {
   color: var(--custom-code-tag);
 }
 
-/* 运算符 */
+/* 运算符（CodeMirror: operator） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-operator {
   color: var(--custom-code-operator);
 }
 
-/* 标点 / 列表符号 */
+/* 标点 / 列表符号（CodeMirror: punctuation, bracket, hr） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-punctuation,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-bullet {
   color: var(--custom-code-punctuation);
 }
 
-/* 正则表达式 / 重要标记（Prism: regex / important） */
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-regexp {
-  color: var(--custom-code-important);
-}
-
-/* 未在 Obsidian 默认主题中单独着色的项保持普通文本色 */
+/* 定义名 / 字面量 / 符号 / 章节等 CodeMirror 默认未单独着色的 token 使用普通文本色 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.class_.inherited__,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.function_,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-title.hljs-function,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-class .hljs-title,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-literal,
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-symbol,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-section,
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-code,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-formula,
-:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-subst {
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-formula {
   color: var(--custom-code-normal);
 }
 
-/* 强调（Prism: italic / bold） */
+/* 嵌套在 literal 内的关键字（如 JSON 的 true/false）继承普通文本色 */
+:is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-literal .hljs-keyword {
+  color: inherit;
+}
+
+/* 强调（CodeMirror: italic / bold） */
 :is(.b3-typography, .protyle-wysiwyg) .hljs .hljs-emphasis {
   color: var(--custom-code-normal);
   font-style: italic;
