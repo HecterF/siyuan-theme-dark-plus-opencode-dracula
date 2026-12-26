@@ -2,6 +2,14 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.15
+
+- Soften the active and pinned tab bar background with a dedicated subtle translucent gray
+- Add dark-theme `color-icon` icon pack adaptation for the top toolbar, floating editor toolbar, breadcrumb items and actions, popup menus, list toggle arrows, and tab bar controls
+- Replace `color-icon` filled triangle arrows with lightweight chevron masks for list toggles, menu submenu arrows, and the main menu dropdown
+- Remove bold styling from completed task item text while restoring the original bold formatting when unchecked
+- Exclude `color-icon` fallback icons (litheness `currentColor`), inline-path plugin icons, and the lock icon from inversion
+
 ## 3.1.14
 
 - Compress `preview.png` (resized to 1360x727, palette-optimized, under 512KB) so the bazaar package check passes
