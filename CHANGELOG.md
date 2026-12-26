@@ -9,6 +9,7 @@ This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyu
 - Remove italic styling from code comments to match Obsidian's default theme
 - Color inherited class names (`hljs-title.class_.inherited__`) as properties and CSS attribute selectors (`hljs-selector-attr`) as tags to match the Obsidian editing view
 - Color Bash option flags (e.g. `-k`, `-X`, `--help`, `--version`) with a dedicated `.hljs-option` property cyan, keeping executable commands yellow in the optional JS snippet
+- Keep Bash hexadecimal literals (e.g. `0x0a`) as plain text white instead of coloring only the leading `0` in the optional JS snippet
 - Keep the rest of the Dracula Markdown colors unchanged
 
 ## 3.1.16

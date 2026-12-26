@@ -142,6 +142,7 @@
     var out = "";
     var index = 0;
     var identRe = /[A-Za-z_][A-Za-z0-9_]*/y;
+    var hexRe = /0[xX][0-9A-Fa-f]*/y;
     var numberRe = /\d+(?:\.\d+)?/y;
     var optionRe = /-{1,2}[A-Za-z0-9][A-Za-z0-9_-]*/y;
     var operatorRe = options.operatorSource ? new RegExp(options.operatorSource, "y") : null;
@@ -182,6 +183,18 @@
           out += '<span class="hljs-operator">' + escapeHtml(match[0]) + "</span>";
           index = operatorRe.lastIndex;
           continue;
+        }
+      }
+      if (options.skipHex && ch === "0" && /[xX]/.test(text.charAt(index + 1))) {
+        var prevHexChar = index > 0 ? text.charAt(index - 1) : prefix.slice(-1);
+        if (!/[A-Za-z0-9_$.]/.test(prevHexChar)) {
+          hexRe.lastIndex = index;
+          match = hexRe.exec(text);
+          if (match) {
+            out += escapeHtml(match[0]);
+            index = hexRe.lastIndex;
+            continue;
+          }
         }
       }
       if (options.wrapNumbers && /\d/.test(ch)) {
@@ -298,6 +311,17 @@
       });
       Array.prototype.forEach.call(root.querySelectorAll(".hljs-variable"), function (element) {
         element.style.color = NORMAL_COLOR;
+      });
+      // hljs may split a hex literal like 0x0a into <span class="hljs-number">0</span>x0a;
+      // unwrap the leading zero so the whole literal stays plain white.
+      Array.prototype.forEach.call(root.querySelectorAll(".hljs-number"), function (element) {
+        if (element.textContent !== "0") {
+          return;
+        }
+        var next = element.nextSibling;
+        if (next && next.nodeType === 3 && /^[xX][0-9A-Fa-f]/.test(next.nodeValue)) {
+          unwrap(element);
+        }
       });
     } else if (kind === "ruby") {
       Array.prototype.forEach.call(root.querySelectorAll(".hljs-title.class_"), function (element) {
@@ -423,6 +447,7 @@
         renderTextNode(node, prefix, {
           operatorSource: SHELL_OPERATORS,
           wrapNumbers: true,
+          skipHex: true,
           matchAttribute: true,
           attributeClass: "hljs-option",
           classifyIdent: function (word) {
