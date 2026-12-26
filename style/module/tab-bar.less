@@ -17,9 +17,9 @@
     flex-wrap: var(--custom-tab-bar-flex-wrap);
 
     .item {
-        /* 页签项 */
+        /* 页签项: !important 用于覆盖内置主题对钉住页签的深灰背景 */
         flex: none;
-        background-color: var(--custom-tab-bar-item-color);
+        background-color: var(--custom-tab-bar-item-color) !important;
         margin: 2px;
         border: 2px solid var(--custom-tab-bar-item-color);
         border-radius: var(--custom-border-radius);
@@ -79,12 +79,12 @@
 
         &:not(.item--readonly):hover {
             /* 鼠标悬浮页签项: 保持淡透明灰, 避免内置深灰背景 */
-            background-color: var(--custom-tab-bar-item-color);
+            background-color: var(--custom-tab-bar-item-color) !important;
         }
 
         &.item--focus {
             /* 被选中的页签项 */
-            background-color: var(--custom-tab-bar-item-color);
+            background-color: var(--custom-tab-bar-item-color) !important;
             border-color: var(--custom-tab-bar-item-color);
             border-bottom-color: var(--custom-striking-color);
 
@@ -137,7 +137,7 @@
 
         &.item--readonly {
             /* 页签栏控件 */
-            background-color: transparent;
+            background-color: transparent !important;
             padding: 0;
 
             .block__icon {
