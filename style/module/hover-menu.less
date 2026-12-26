@@ -469,3 +469,8 @@
 // .b3-menu.b3-list.b3-list--background.hint--menu>.b3-list-item:last-child>div.b3-list-item__first {
 //     margin: auto;
 // }
+
+/* 适配 color-icon 图标包: 菜单项图标内置深色填充, 深色主题下反色并保持色相 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-menu .b3-menu__item > svg {
+    filter: invert(1) hue-rotate(180deg);
+}
