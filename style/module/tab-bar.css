@@ -13,7 +13,7 @@
 .layout-tab-bar .item {
   /* 页签项 */
   flex: none;
-  background-color: transparent;
+  background-color: var(--custom-tab-bar-item-color);
   margin: 2px;
   border: 2px solid var(--custom-tab-bar-item-color);
   border-radius: var(--custom-border-radius);
@@ -60,6 +60,10 @@
   color: var(--b3-theme-surface);
   background-color: var(--b3-theme-on-surface);
 }
+.layout-tab-bar .item:not(.item--readonly):hover {
+  /* 鼠标悬浮页签项: 保持淡透明灰, 避免内置深灰背景 */
+  background-color: var(--custom-tab-bar-item-color);
+}
 .layout-tab-bar .item.item--focus {
   /* 被选中的页签项 */
   background-color: var(--custom-tab-bar-item-color);
@@ -101,6 +105,7 @@
 }
 .layout-tab-bar .item.item--readonly {
   /* 页签栏控件 */
+  background-color: transparent;
   padding: 0;
 }
 .layout-tab-bar .item.item--readonly .block__icon {

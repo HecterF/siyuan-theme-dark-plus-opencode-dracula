@@ -19,7 +19,7 @@
     .item {
         /* 页签项 */
         flex: none;
-        background-color: transparent;
+        background-color: var(--custom-tab-bar-item-color);
         margin: 2px;
         border: 2px solid var(--custom-tab-bar-item-color);
         border-radius: var(--custom-border-radius);
@@ -77,6 +77,11 @@
             }
         }
 
+        &:not(.item--readonly):hover {
+            /* 鼠标悬浮页签项: 保持淡透明灰, 避免内置深灰背景 */
+            background-color: var(--custom-tab-bar-item-color);
+        }
+
         &.item--focus {
             /* 被选中的页签项 */
             background-color: var(--custom-tab-bar-item-color);
@@ -132,6 +137,7 @@
 
         &.item--readonly {
             /* 页签栏控件 */
+            background-color: transparent;
             padding: 0;
 
             .block__icon {
