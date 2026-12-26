@@ -504,11 +504,14 @@
   }
 
   function patchHljs(hljs) {
-    if (!hljs || hljs.__siyuanCodeEnhanced) {
+    if (!hljs) {
       return;
     }
+    // Keep a single reference to the original highlighter so re-saving the
+    // snippet in SiYuan replaces the wrapper instead of skipping or nesting it.
+    var originalHighlight = hljs.__siyuanCodeOriginalHighlight || hljs.highlight;
+    hljs.__siyuanCodeOriginalHighlight = originalHighlight;
     hljs.__siyuanCodeEnhanced = true;
-    var originalHighlight = hljs.highlight;
     hljs.highlight = function (code, options) {
       var actualOptions = options;
       var grammar = options && options.language ? this.getLanguage(options.language) : null;
