@@ -228,9 +228,10 @@ body.body--window {
     }
 }
 
-/* 适配 color-icon 图标包: 其 iconTerminal 内置深色填充 #262626, 深色主题下反色显示 */
-:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #barCommand > svg {
-    filter: invert(1);
+/* 适配 color-icon 图标包: 顶部工具栏图标内置深色填充, 深色主题下反色并保持色相
+ * 排除 color-icon 缺失而回退到 litheness(currentColor) 的同步/日记按钮, 以及内联 path 的插件图标 */
+:root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) #toolbar .toolbar__item:not(#barSync):not(#barDailyNote) > svg:has(> use) {
+    filter: invert(1) hue-rotate(180deg);
 }
 
 /* 被激活的控件 */
