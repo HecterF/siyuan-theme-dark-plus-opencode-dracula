@@ -36,11 +36,6 @@
 
 /* 页签新窗口 */
 body.body--window {
-    // 为新窗口顶部的窗口标题栏预留空间(标题栏 fixed 在窗口顶部)
-    >.fn__flex-1 {
-        margin-top: var(--custom-bar-height);
-    }
-
     #layouts {
         // padding-top: var(--custom-bar-height);
 
@@ -69,15 +64,13 @@ body.body--window {
     }
 
     .toolbar__window {
-        /* 新窗口标题栏: 基于思源内置的 position: fixed 定位扩展为顶部整条标题栏，
-         * 保留原生拖动区域并支持双击最大化/还原(不依赖 theme.js) */
-        top: 0;
-        left: 0;
-        right: 0;
+        /* 新窗口标题栏: .toolbar__window 由思源追加到 body 末尾,
+         * 使用 flex order 将其排到窗口顶部并占据自身高度，避免遮挡页签栏(不依赖 theme.js) */
+        position: static;
+        order: -1;
         width: 100%;
         height: var(--custom-bar-height);
         box-sizing: border-box;
-        z-index: 502;
 
         // 按钮靠右
         justify-content: flex-end;
@@ -109,8 +102,11 @@ body.body--window {
         .window-tools();
     }
 
-    // KDE 等把部分窗口按钮放在左侧时，左侧控件条保持自适应宽度
+    // KDE 等把部分窗口按钮放在左侧时，左侧控件条保持原生固定定位与自适应宽度
     .toolbar__window--left {
+        position: fixed;
+        top: 0;
+        left: 0;
         right: auto;
         width: auto;
         border-bottom: none;
