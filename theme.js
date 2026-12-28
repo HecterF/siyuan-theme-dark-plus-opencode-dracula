@@ -382,12 +382,7 @@ window.theme.changeThemeMode = function (
 
 switch (window.theme.clientMode) {
     case "window":
-        /* 调整窗口控件位置 */
-        const toolbar__window = document.querySelector("body > .toolbar__window");
-        const layouts = document.getElementById("layouts")?.parentElement;
-        if (toolbar__window && layouts) {
-            document.body.insertBefore(toolbar__window, layouts);
-        }
+        /* 新窗口的窗口控件由思源原生 fixed 定位，不再移动其 DOM 位置 */
     case "app":
         /* 设置 Electron 原生主题模式 */
         window.theme.setNativeTheme();

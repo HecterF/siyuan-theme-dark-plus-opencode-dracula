@@ -41,7 +41,7 @@ body.body--window {
 
         .layout-tab-bar--readonly {
             /* 页签栏 */
-            padding-right: 0 !important;
+            // 保留思源原生为右侧窗口控件预留空间的 padding-right(由 tabUtil 动态计算)
 
             .item--readonly {
                 >.fn__flex-1 {
@@ -64,27 +64,29 @@ body.body--window {
     }
 
     .toolbar__window {
-        /* 新窗口标题栏 */
-        width: 100%;
-        position: initial;
-        z-index: initial;
-
+        /* 新窗口窗口控件
+         * 保留思源内置的 position: fixed; top: 0; right: 0; z-index: 502;
+         * 不要覆盖为 position: initial，否则未加载 theme.js 时会被排到 body 末尾(窗口底部) */
         // 按钮靠右
         justify-content: flex-end;
 
-        border-bottom: 1px solid var(--b3-border-color);
+        border-bottom: none;
 
         app-region: drag;
+        -webkit-app-region: drag;
 
-        >* {
-            app-region: no-drag;
-        }
-
-        // 窗口控件
+        // 仅按钮不参与拖动；保留 .toolbar__window-drag 的窗口拖动区域
         >.toolbar__item {
+            app-region: no-drag;
+            -webkit-app-region: no-drag;
             // 避免在页内全屏时被遮挡
             position: relative;
             z-index: 502;
+        }
+
+        >.toolbar__window-drag {
+            app-region: drag;
+            -webkit-app-region: drag;
         }
 
         >.toolbar__item--active {

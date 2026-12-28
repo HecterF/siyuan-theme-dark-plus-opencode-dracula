@@ -2,6 +2,12 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.19
+
+- Fix detached window title bar dropping to the bottom of the window and becoming undraggable when `theme.js` is not loaded (e.g. the bazaar package): keep SiYuan's native `position: fixed` placement of `.toolbar__window` instead of overriding it with `position: initial`
+- Preserve the native `.toolbar__window-drag` drag region and only set `no-drag` on window control buttons
+- Stop forcing `padding-right: 0` on the detached window tab bar controls so the native spacing for window buttons is kept
+
 ## 3.1.18
 
 - Recolor code blocks to match the Obsidian default dark theme editing-view (CodeMirror) palette: background `#232323`, normal `#dadada`, comments `#666666` (upright), keywords `#fa99cd`, functions/types/properties/builtins `#e0de71`, variables/parameters/links `#53dfdd`, numbers `#a882ff`, strings/regex/selectors `#44cf6e`, operators/tags `#fb464c`, punctuation `#b3b3b3`; definition names, literals and symbols stay at normal text color
