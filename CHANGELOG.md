@@ -2,6 +2,10 @@
 
 This repository is a derivative of [Dark+](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus) by Zuoqiu Yingyi, licensed under AGPL-3.0. For historical Dark+ changes before this fork, see the [upstream changelog](https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus/blob/main/CHANGELOG.md).
 
+## 3.1.22
+
+- Hide separators inside slash/hint menus (`.hint--menu .b3-menu__separator`) in the theme CSS, so the separator no longer depends on a JavaScript snippet injecting a `<style>` element at runtime
+
 ## 3.1.21
 
 - Fix the detached window title bar overlapping the tab bar: place `.toolbar__window` at the top with `position: static; order: -1` so it occupies its own height in the window flex column instead of relying on a fixed `margin-top` offset that can be shorter than the native/Window Controls Overlay title bar height

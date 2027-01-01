@@ -486,3 +486,8 @@
 :root[data-theme-mode="dark"]:has(#iconScript[src*="/color-icon/"]) .b3-menu .b3-menu__item > svg.b3-menu__icon--small > use {
     display: none;
 }
+
+/* 隐藏斜杠菜单等 hint 菜单中的分割线 */
+.hint--menu .b3-menu__separator {
+    display: none !important;
+}
